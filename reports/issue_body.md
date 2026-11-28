@@ -1,302 +1,192 @@
-# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-11-27
+# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-11-28
 
-- **New candidate records across sources:** 178
-- **Papers passing keyword filter:** 24
+- **New candidate records across sources:** 356
+- **Papers passing keyword filter:** 14
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Stress-Redistributing Elastomer-Infiltrated Porous OMIEC Networks for Mechanically Robust Organic Electrochemical Transistors](https://doi.org/10.1021/acsami.6c15482)
+### 1. [A novel bioelectronic sensor based on integrating SnS2-assisted catalysis and HCR amplification for rapid visual microRNA-145 detection](https://doi.org/10.1016/j.snb.2026.140888)
 
-**Authors:** Haihong Guo, Lin Gao, Yusheng Tang, Xinru Sun, Haozhe Liu, Yujie Peng, Ding Zheng, Junsheng Yu  
-**Venue/category:** ACS Applied Materials & Interfaces  
-**Date:** 2026-11-27  
-**DOI:** `10.1021/acsami.6c15482`  
+**Authors:** Xiaohan Liu, Yujin Li, Futing Wang, Changxiao Song, Siyu Long, Yifan Lyu, Ren Cai, Hongfen Yang  
+**Venue/category:** Sensors and Actuators B: Chemical  
+**Date:** 2026-12-01  
+**DOI:** `10.1016/j.snb.2026.140888`  
 **Source(s):** Crossref  
-**Keyword score:** 87  
-**Matched:** bioelectronics, bioelectronic, organic bioelectronics, electrophysiological, organic electrochemical transistor, organic electrochemical transistors, oect, omiec, electrochemical transistor  
+**Keyword score:** 19  
+**Matched:** bioelectronic, bioelectronic sensor  
+
+---
+
+### 2. [Growth-enhanced digital immunoassay for rapid and ultrasensitive detection of cytokine panel](https://doi.org/10.1016/j.bios.2026.119446)
+
+**Authors:** Chao Chen, Nanxi Yu, Mukesh Thapa, Monica Venkataramana, Eider F. Moreno Cortes, Erica Forzani, Januario E. Castro, Shaopeng Wang  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.bios.2026.119446`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 3. [A magnetic core-shell heterojunction-based electrode-immobilization-free strategy for ratiometric PEC-EC dual-mode assay with machine learning-enhanced data fusion](https://doi.org/10.1016/j.bios.2026.119460)
+
+**Authors:** Xuechen Zhang, Yanru Zhang, Xue Fan, Wenbo Song, Daqian Song  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.bios.2026.119460`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 4. [Engineering a Fully Integrated Modular Polymeric Microneedle Architecture for Wearable Biomarker Monitoring](https://doi.org/10.1002/adhm.72018)
+
+**Authors:** Wildan Hanif, Yuming Jin, Erol Hasan, Muhammad Ihsan Maulana, Yurii Tsyban, Somayah S. Qutub, Xiaole Li, Saptami Suresh Shetty, Khaled Mutabagani, Gilles Lubineau, Khaled N. Salama, Dana Alsulaiman  
+**Venue/category:** Advanced Healthcare Materials  
+**Date:** 2026-11-28  
+**DOI:** `10.1002/adhm.72018`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
 
 **Abstract**
 
-Abstract Stretchable organic electrochemical transistors (OECTs) require mechanically robust organic mixed ionicelectronic conductors (OMIECs) that can maintain stable ion-electron coupling under large mechanical deformation. However, although porous OMIEC architectures are advantageous for enhancing ion transport and deformability, they remain mechanically vulnerable because deformation-induced stress concentrates at pore-interconnecting regions, triggering crack initiation and propagation. Here, we develop an elastomer-infiltrated porous semiconductor (EIPS) strategy to reinforce mechanically fragile OMIEC films through the formation of an interpenetrating semiconductor-elastomer network. Ordered porous OMIEC films are constructed via a hydrophobic-additive-assisted breath-figure assembly, followed by elastomer infiltration to enable efficient mechanical load transfer and stress redistribution throughout the porous framework. Finite-element analysis reveals that elastomer infiltration homogenizes tensile stress distribution, reduces stress concentration at pore walls, and delays crack evolution during deformation. Consequently, the crack-onset strain increases substantially from 14.0 ± 4.2% for bare porous OMIEC films to 44.0 ± 4.2% for EIPS films, enabling EIPS OECTs to remain operational at a maximum tested tensile strain of 80%. Furthermore, the EIPS-based OECT platform demonstrates reliable bioelectronic functionalities, including non-invasive glucose sensing and electrophysiological signal monitoring, under mechanically deformed conditions. These results establish elastomer infiltration as an effective interface-engineering strategy for constructing mechanically resilient OMIEC architectures and advancing robust stretchable organic bioelectronics.
+ABSTRACT Electrochemical microneedles offer a promising route toward minimally‐invasive biomarker monitoring from dermal interstitial fluid (ISF), yet their practical translation remains hindered by the challenges of integrating efficient fluid extraction, robust skin penetration, high analytical performance, and scalable manufacturing within a single system. While advances have been made in individual microneedle components, fully integrated architectures that satisfy these analytical and practical requirements remain limited. To address this gap, we establish herein a modular materials‐driven architecture that synergistically combines three modules: (i) a mechanically robust porous polymeric microneedle (PMN) for rapid, high‐capacity capillary‐driven ISF extraction; (ii) a multifunctional hydrogel interfacial layer that facilitates analyte transport and integrates the PMN with the electrochemical transducer; and (iii) a programmable MXene‐based transducer for biomarker‐specific detection. By engineering pore morphology, polymer network architecture, and interfacial transport, the biosensing architecture balances efficient fluid transport, mechanical robustness, and electrochemical performance while remaining compatible with scalable manufacturing. As a proof‐of‐concept, the architecture was programmed for lactate monitoring, demonstrating sensitive and selective detection in vitro, robust operation on ex vivo human skin, and compatibility with a portable potentiostat. Collectively, this work establishes a generalizable framework for polymeric microneedle‐based biosensors, providing a scalable pathway toward next‐generation transdermal bioelectronics for health and wellness.
 
 ---
 
-### 2. [Materials and Architectural Engineering of Soft Power Sources for Implantable Bioelectronics](https://doi.org/10.1007/s11814-026-00883-0)
+### 5. [Mechanically robust and breathable ultrathin nanofiber/hydrogel composite electronic skin for continuous electrophysiological signal acquisition](https://doi.org/10.1016/j.jcis.2026.141804)
 
-**Authors:** Minju Kim, Minyeong Kim, San Kim, Jongsu Lee, Sulki Park, Sung-Hyuk Sunwoo  
-**Venue/category:** Korean Journal of Chemical Engineering  
-**Date:** 2026-11-27  
-**DOI:** `10.1007/s11814-026-00883-0`  
-**Source(s):** Crossref  
-**Keyword score:** 31  
-**Matched:** bioelectronics, bioelectronic, implantable bioelectronics  
-
----
-
-### 3. [Fluorescence imaging of sepsis via a dual-responsive fluorescent probe for viscosity and SO₂ detection](https://doi.org/10.1016/j.snb.2026.141303)
-
-**Authors:** Xiang Wang, Wei Wang, Feifei Jiang, Jixiang Zhang, Han Shi, Xucong Zhou, Jin Zhou, Quan Zhang  
-**Venue/category:** Sensors and Actuators B: Chemical  
+**Authors:** Boyu Zhang, Daoxiong Qian, Ziwei Chen, Mingxu Wang, Jian Shi, Hideaki Morikawa, Qin Zhang, Chunhong Zhu  
+**Venue/category:** Journal of Colloid and Interface Science  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.snb.2026.141303`  
+**DOI:** `10.1016/j.jcis.2026.141804`  
 **Source(s):** Crossref  
-**Keyword score:** 18  
-**Matched:** fluorescence imaging, fluorescent probe  
+**Keyword score:** 13  
+**Matched:** electrophysiological, electronic skin  
 
 ---
 
-### 4. [Synergistic PEC-FL microfluidic biosensing based on liposome-regulated Co-CQDs and Z-scheme BiVO4/Au/ZnIn2S4 for sensitive detection of CA19-9](https://doi.org/10.1016/j.bios.2026.119462)
+### 6. [Review on progress of rare earth luminescent nanocrystals for bioimaging and biosensing applications in 2025](https://doi.org/10.1016/j.jre.2026.08.029)
 
-**Authors:** Shi Peng, Hanyu Wang, Tianqi Yan, Qian Xu, Chuxuan Liu, Luyu Li, Faying Li, Qin Wei, Guangyong Zhang  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.bios.2026.119462`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 5. [Anti-fouling electrochemical immunosensor enables on-site and simultaneous detection of adalimumab and infliximab directly in undiluted serum with clinical validation](https://doi.org/10.1016/j.bios.2026.119449)
-
-**Authors:** Yun-Ting Chen, Jia-Hui Lu, Yi-Lan Lin, Qing-Wen Huang, Shu-Yao He, Jing-Wen Han, Wen-Di Han, Pin-Fang Huang, Meng-Meng Liu  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.bios.2026.119449`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 6. [Advanced ultrathin NbVSeOx EGFET sensor arrays for broad-range and high-sensitivity cardiac protein detection](https://doi.org/10.1016/j.bios.2026.119463)
-
-**Authors:** Tung-Ming Pan, Wen-Hsin Chien, Wei-Che Weng, Shao-Hsuan Chang, Jim-Long Her  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.bios.2026.119463`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 7. [A bimetallic AuNPs/MOF modified 3D-stacked electrode array chip for multichannel real-time monitoring of H2O2 released by cancer cells](https://doi.org/10.1016/j.bios.2026.119444)
-
-**Authors:** Beibei Lu, Xuefei Zhao, Wanlei Gao, Panhui Yang, Ji Gao, Xiaopeng Chen, Qiuling Deng, Chunping Jia, Jianlong Zhao, Qinghui Jin  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.bios.2026.119444`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 8. [MetaVision-SPR: a 96-well chromatic Meta-SPR imaging platform for tumor biomarker quantification and apparent kinetic prescreening](https://doi.org/10.1016/j.bios.2026.119175)
-
-**Authors:** Liangjun Yang, Chuncan Zhou, Mingqian Chen, Hotung Cheng, Siqin Tan, Yihui Yang, Wen Li, Wenjun Hu, Gang Logan Liu, Jun Song, Fei Ge  
-**Venue/category:** Biosensors and Bioelectronics  
+**Authors:** Wei Feng, Hao Dong, Ling-Dong Sun  
+**Venue/category:** Journal of Rare Earths  
 **Date:** 2026-12-01  
-**DOI:** `10.1016/j.bios.2026.119175`  
+**DOI:** `10.1016/j.jre.2026.08.029`  
 **Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
+**Keyword score:** 12  
+**Matched:** bioimaging  
 
 ---
 
-### 9. [Disposable stepped radial microfluidic test card for multiplex electrochemical whole-blood analysis](https://doi.org/10.1016/j.bios.2026.119187)
+### 7. [Rare-earth-doped zirconium-based upconversion nanomaterials for bioimaging and tumor therapy](https://doi.org/10.1016/j.jre.2026.01.017)
 
-**Authors:** Jingyi Han, Jinhong Guo, Jie Cheng, Shan Liu, Diangeng Li  
-**Venue/category:** Biosensors and Bioelectronics  
+**Authors:** Mingyue Xie, Jing Zhao, Lele Gao, Binbin Ding, Ping'an Ma, Jun Lin  
+**Venue/category:** Journal of Rare Earths  
 **Date:** 2026-12-01  
-**DOI:** `10.1016/j.bios.2026.119187`  
+**DOI:** `10.1016/j.jre.2026.01.017`  
 **Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
+**Keyword score:** 12  
+**Matched:** bioimaging  
 
 ---
 
-### 10. [Biphasic spatiotemporal regulation of Cas12a substrate cleavage enables one-pot autocatalytic CRISPR biosensing of non-nucleic-acid targets](https://doi.org/10.1016/j.bios.2026.119152)
+### 8. [Amphiphilic polysiloxane nanoplatforms for AIE photosensitizer encapsulation: enhanced near-infrared fluorescence and ROS generation](https://doi.org/10.1016/j.reactfunctpolym.2026.106969)
 
-**Authors:** Tai Ye, Mei Xue, Bingjing Zhou, Shuwei Kang, Zhaobao Chen, Zilong Tang, Shihui Yang, Qianling Zhao, Min Yuan, Jinsong Yu, Hui Cao, Liling Hao et al.  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.bios.2026.119152`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 11. [Biohybrid organoid-robot sensing for olfaction intelligence](https://doi.org/10.1016/j.bios.2026.119107)
-
-**Authors:** Nan Jiang, Yingying Xue, Yuhan Peng, Mengxue Liu, Jiahao Hu, Qifei Wang, Qunchen Yuan, Changming Chen, Yiqun Yu, Liquan Huang, K. Jimmy Hsia, Hui Lin et al.  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.bios.2026.119107`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 12. [Bidirectional photo-induced and phosphate-mediated nanozyme-based sensing platform via metal valence switching for screening multiple antioxidants](https://doi.org/10.1016/j.bios.2026.119192)
-
-**Authors:** Huiyan Du, Yue Ren, Guohui Cao, Yang Song, Lijun Luo, Dong Liu, Tianyan You  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.bios.2026.119192`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 13. [Green metal nanoparticles for diagnostic applications and bioimaging](https://doi.org/10.1016/b978-0-443-51024-3.00014-9)
-
-**Authors:** Govindan Suresh Kumar, Kesavan Lalithambigai, Mohammed Mujahid Alam  
-**Venue/category:** Green Metal Nanoparticles for Biomedical and Pharmaceutical Applications  
+**Authors:** Shuhe Huang, Li Yang, Xue Chen, Yuanhang Li, Chaolin Liu, Xudong Xie, Zhixian Liu, Mengqin Li, Zhengjian Qi  
+**Venue/category:** Reactive and Functional Polymers  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/b978-0-443-51024-3.00014-9`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** bioimaging  
-
----
-
-### 14. [Transparent ultrasound transducers for bioimaging and beyond](https://doi.org/10.1038/s44287-026-00354-y)
-
-**Authors:** Jaewoo Kim, Seonghee Cho, Jeongwoo Park, Woohyun Jin, Mingyu Ha, Donggyu Kim, Peeyush Malik, Hyung Ham Kim, Qifa Zhou, Lihong V. Wang, Chulhong Kim  
-**Venue/category:** Nature Reviews Electrical Engineering  
-**Date:** 2026-11-27  
-**DOI:** `10.1038/s44287-026-00354-y`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** bioimaging  
-
----
-
-### 15. [Peroxynitrite-activated near-infrared fluorescence sensing platform for early non-invasive IBD diagnosis, herbal formula efficacy evaluation and anti-enteritis bioactive components screening](https://doi.org/10.1016/j.talanta.2026.130568)
-
-**Authors:** Liufang Hu, Tian Li, Shengju Zeng, Juan Ouyang, Siyi Huang, Desheng Sun, Zixuan Yang, Qi Wang, Zhihong Yao, Chun-Yan Li  
-**Venue/category:** Talanta  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.talanta.2026.130568`  
+**DOI:** `10.1016/j.reactfunctpolym.2026.106969`  
 **Source(s):** Crossref  
 **Keyword score:** 10  
 **Matched:** near-infrared fluorescence  
 
 ---
 
-### 16. [Targeted probes for fluorescence imaging and photodynamic therapy of breast cancer](https://doi.org/10.1016/j.ejmech.2026.119333)
+### 9. [Full-field X-ray fluorescence imaging system based on CMOS camera and its image processing methods: Development and Application](https://doi.org/10.1016/j.sab.2026.107694)
 
-**Authors:** Hans Schmitthenner, Zihao Li, Tori L. Russell, Jaclyn Conley, Gabriella Redman, Christopher W. DeNyse, Andrew M. O'Brien, Micah J. Hrubec, Matthew P. Henry, Griffin Pileski, Ernestina Domey, Anakin de la Cruz Flecha et al.  
-**Venue/category:** European Journal of Medicinal Chemistry  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.ejmech.2026.119333`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 17. [Second-Window Indocyanine Green fluorescence imaging differentiates inflammation from necrotic tissue in early burn wounds](https://doi.org/10.1016/j.burns.2026.108246)
-
-**Authors:** Aiping Liu, Bailey Donahue, Joana Pashaj, Brian Pogue, Angela Gibson  
-**Venue/category:** Burns  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.burns.2026.108246`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 18. [Near-Infrared Indocyanine Green (NIR-ICG) Fluorescence Imaging for Intraoperative Detection of Endometriosis: A Systematic Review and Meta-Analysis](https://doi.org/10.1016/j.jeud.2026.100173)
-
-**Authors:** Antonio Privitera, Charles Nagy, Moamar Al-Jefout, Shiva Harikrishnan, Caroline Alphine Jenitha, Sun-Wei Guo  
-**Venue/category:** Journal of Endometriosis and Uterine Disorders  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.jeud.2026.100173`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 19. [Biodegradable organosilica-shelled Zn-MOF nanocarriers for selective cancer theranostics: Dual-domain rosmarinic acid loading, pH-responsive release and fluorescence imaging](https://doi.org/10.1016/j.colsurfa.2026.141706)
-
-**Authors:** Hanh-Vy Tran Nguyen, Van Ha Nguyen, Ngoc Xuan Dat Mai, Linh Ho Thuy Nguyen, Dieu Thuy Thi Ung, Gayoung Yoon, Sang Sub Kim, Hyoun Woo Kim, Paolo Matteini, Long Binh Vong, Tan Le Hoang Doan  
-**Venue/category:** Colloids and Surfaces A: Physicochemical and Engineering Aspects  
-**Date:** 2026-12-01  
-**DOI:** `10.1016/j.colsurfa.2026.141706`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 20. [The Learning Curve: A Narrative Review on Integrating Indocyanine Green Fluorescence Imaging Into Robotic Cholecystectomy Training](https://doi.org/10.7759/cureus.120339)
-
-**Authors:** Constantinos G Zografos, Panagiotis Drymousis, Hemant Sheth, Fiammetta Soggiu, Tushar Agarwal, Evangelos Menenakos, Dimitrios Schizas, Nikolaos Garmpis, Prodromos Kanavidis  
-**Venue/category:** Cureus  
-**Date:** 2026-11-27  
-**DOI:** `10.7759/cureus.120339`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 21. [Noble-metal-free MXene–aptamer biointerface for electrochemical recognition of Nd3+](https://doi.org/10.1016/j.matchemphys.2026.133413)
-
-**Authors:** Somya Sadaf, Jaydeep Kanungo, Chinmay Ghoroi  
-**Venue/category:** Materials Chemistry and Physics  
+**Authors:** Ze He, Ning Huang, Zhu An, Peng Wang, Meng Wang, Ming Wang, Chunhui Dong, Yi Gu, Qingxian Zhang  
+**Venue/category:** Spectrochimica Acta Part B: Atomic Spectroscopy  
 **Date:** 2027-02-01  
-**DOI:** `10.1016/j.matchemphys.2026.133413`  
+**DOI:** `10.1016/j.sab.2026.107694`  
 **Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** biointerface  
+**Keyword score:** 9  
+**Matched:** fluorescence imaging  
 
 ---
 
-### 22. [Recent advances in flexible tactile sensors based on PEDOT:PSS](https://doi.org/10.1016/j.wees.2026.03.001)
+### 10. [Surfactant-doped PEDOT films as dual-function bioelectronic coatings with enhanced charge storage capacity and antibiofilm activity](https://doi.org/10.1016/j.bioelechem.2026.109366)
 
-**Authors:** Aoxi Yu, Borui Zhang, Zeming Li, Tao Jiang, Shujuan Liu, Qiang Zhao  
-**Venue/category:** Wearable Electronics  
+**Authors:** Abdullah, Sara Shakibania, Ewa Zabłocka-Godlewska, Krzysztof Aniołek, Katarzyna Krukiewicz  
+**Venue/category:** Bioelectrochemistry  
 **Date:** 2026-12-01  
-**DOI:** `10.1016/j.wees.2026.03.001`  
+**DOI:** `10.1016/j.bioelechem.2026.109366`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** bioelectronic  
+
+---
+
+### 11. [Wearable Electrochemical Microneedle Biosensors for Continuous Metabolic Monitoring in Interstitial Fluid: Challenges in Clinical Translation](https://doi.org/10.1021/acssensors.6c04267)
+
+**Authors:** Ng Christina Le, Masoud Khazaei, Pritam Sharma, Nicolas H. Voelcker  
+**Venue/category:** ACS Sensors  
+**Date:** 2026-11-28  
+**DOI:** `10.1021/acssensors.6c04267`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** biointerface, biosensor  
+
+**Abstract**
+
+Abstract Metabolic dysfunction is characterized by a representative set of biomarkers, including glucose, lactate, and ketones. Their levels fluctuate rapidly in response to various factors, including but not limited to food intake, physical exercise, stress, and circadian rhythm. Short-term changes in these biomarkers can be missed by typical intermittent measurements, leaving temporally dispersed detection and management of metabolic dysfunctions incomplete. Continuous monitoring may therefore enable earlier detection of metabolic disturbances, improved temporal resolution, and personalized management. Among various types of wearable sensors that can be used for monitoring biomarkers in interstitial fluid (ISF), there are miniaturized electrodes in the form of microneedles (MNs) that represent a minimally invasive, skin-interfaced, and continuous monitoring tool. However, the translational potential of this technology depends not only on meeting obvious performance factors such as sensitivity, range, and selectivity. It also requires overcoming signal drift, calibration instability, biofouling, reference electrode instability, and integration challenges with miniaturized wearable electronics. These biosensors must also account for physiological factors, such as blood-to-ISF compartment differences and time lag. Thus, this review considers the continuous monitoring of metabolites in ISF using MN biosensors from an engineering perspective, highlighting their related limitations and potential failure modes, drift-control and calibration approaches, and biointerface stability alongside the corresponding validation aspects. Examples beyond glucose, lactate, and ketones are only considered where they clarify architecture, biointerface engineering, calibration, or validation constraints relevant to metabolic ISF monitoring.
+
+---
+
+### 12. [Structural design of PEDOT:PSS fiber bundles for wearable thermoelectric fabrics](https://doi.org/10.1016/j.matlet.2026.142043)
+
+**Authors:** Hui Qiu, Jiawei Yan, An-Quan Xie  
+**Venue/category:** Materials Letters  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.matlet.2026.142043`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** pedot:pss  
 
 ---
 
-### 23. [Self-Prognostic Electronic Skin for Reliability-Aware Wearable Sensing](https://doi.org/10.1021/acssensors.6c03046.s001)
+### 13. [Composition-Dependent Tuning of Naturally Derived Photocrosslinkable Protein–Polysaccharide Hydrogels for Biointerface Design](https://doi.org/10.1007/s10924-026-04043-7)
 
-**Date:** 2026-11-27  
-**DOI:** `10.1021/acssensors.6c03046.s001`  
+**Authors:** Dikshita Madkatte, Marcus Soter, Julia Börke, Doris Heinrich, Thi-Huong Nguyen  
+**Venue/category:** Journal of Polymers and the Environment  
+**Date:** 2026-11-28  
+**DOI:** `10.1007/s10924-026-04043-7`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** electronic skin  
-
----
-
-### 24. [Chitosan-Derived Carbon Dots for Fluorescence Detection of Hg2+: Selectivity, Real-Water Assessment, and Computational Insights](https://doi.org/10.3390/s26237505)
-
-**Authors:** Maha G. AlRadadi, Ohoud S. Al-Qurashi, Basma G. Alhogbi, Zoya Zaheer  
-**Venue/category:** Sensors  
-**Date:** 2026-11-27  
-**DOI:** `10.3390/s26237505`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** fluorescent probe  
+**Matched:** biointerface  
 
 **Abstract**
 
-Carbon dots (CDs) were prepared from chitosan by a one-step hydrothermal route without dopants or post-synthetic modification and assessed as fluorescent probes for aqueous Hg2+. Characterization revealed mostly disordered carbonaceous nanodomains bearing nitrogen- and oxygen-containing surface groups, with an apparent BET surface area of 223.18 m2 g−1. The intrinsic fluorescence remained stable for 120 h and after six months at 4 °C; the storage stability of the Hg2+ response was not evaluated. Hg2+ caused the strongest quenching among the tested metals (65.22%). Coexisting Ni2+, Cu2+, and Pb2+ attenuated this quenching from 65.72% to 19.53–34.36%, whereas Fe3+ had little effect. The response was linear over 0.5–5 µM (quantification range 0.956–5 µM), and 0.1 µM Hg2+ was clearly detected. Hg2+-induced quenching was retained in well water, wastewater, and tap water, although its magnitude was matrix-dependent. Illustrative density functional theory calculations on neutral-atom carbon quantum dot (CQD) models showed weaker adsorption for Hg@CQD (−0.60 eV) than for Cr@CQD but the smallest HOMO–LUMO gap (0.211 eV); because these models do not represent aqueous Hg2+ and Cr(VI), they cannot establish the quenching mechanism or selectivity. Chitosan-derived CDs are a fast-responding fluorescent platform for Hg2+, although recovery studies and matrix-matched calibration are required for quantitative use.
+Abstract Device-associated biofouling, including platelet adhesion and bacterial colonization on blood-contacting surfaces, remains a major challenge limiting the long-term performance of medical devices despite advances in biomaterial design. Naturally derived photocrosslinkable hydrogel composites offer a promising strategy for the development of antifouling biointerfaces by combining the high hydration capacity of hydrogel networks with the intrinsic biological functionalities of their constituent polymers. In this study, photocrosslinkable gelatin methacryloyl (GelMA) and glycol chitosan methacrylate (GCMA) hydrogels were investigated across six GelMA: GCMA mass ratios (80:20, 85:15, 90:10, 95:5, 98:2, and 100:0), while maintaining a constant total polymer concentration. Lithium phenyl-2,4,6-trimethylbenzoylphosphinate (LAP) was used as the photoinitiator. The resulting hydrogel networks were characterized using ATR-FTIR spectroscopy, photorheology, indentation-derived elastic modulus measurements, water contact-angle analysis, swelling and gel-fraction measurements, and streaming-potential zeta-potential analysis. Increasing GCMA incorporation increased network stiffness (0.09–0.54 MPa) and gel fraction (66.4–86.3%), while reducing swelling capacity (292–79%) and surface hydrophilicity (contact angle 19.4°–55.2°). These results demonstrate a clear composition-dependent regulation of the mechanical and physicochemical properties of the GelMA: GCMA hydrogel system. Biological evaluation under static in vitro conditions revealed that GelMA-rich formulations showed reduced platelet adhesion relative to glass, whereas increasing GCMA content generally improved antibacterial performance against Staphylococcus aureus (S.aureus) . The results demonstrate that adjusting the GelMA: GCMA composition enables coordinated tuning of mechanical, physicochemical, and biological interfacial properties, with the 90:10 formulation providing the most favourable overall balance. These findings demonstrate the potential of naturally derived photocrosslinkable protein–polysaccharide hydrogels as compositionally tunable biointerface materials for blood-contacting applications.
+
+---
+
+### 14. [载四苯基卟啉锌聚合物纳米粒的生物分布与肿瘤选择性蓄积及其在肿瘤荧光诊断中的应用](https://doi.org/10.37539/260924.2026.20.46.010)
+
+**Authors:** Nikita Sergeevich Boldyrev, Denis Valerievich Mishchenko, Svetlana Viktorovna Kurmaz  
+**Venue/category:** Themed collection of papers from Foreign international scientific conference «Joint innovation - joint development». by HNRI «National development» in cooperation with PS of UA. September 2026. – Harbin (China)  
+**Date:** 2026-11-28  
+**DOI:** `10.37539/260924.2026.20.46.010`  
+**Source(s):** Crossref  
+**Keyword score:** 6  
+**Matched:** fluorescence imaging  
+
+**Abstract**
+
+The development of new methods for the diagnosis and therapy of oncological diseases remains one of the key challenges in modern medicine. Photodynamic therapy (PDT) is a promising non-invasive method; however, its efficacy depends on photosensitizers, many of which, such as zinc tetraphenylporphyrin (ZnTPP), are hydrophobic, which limits their practical application. This work describes the synthesis of amphiphilic terpolymers based on N-vinylpyrrolidone (VP) to create water-soluble nanoscale systems (nanoparticles, NPs) for ZnTPP delivery. The obtained nanoparticles were characterized, and their stability in model media was investigated. The biodistribution of the nanoparticles was studied using in vivo and ex vivo fluorescence imaging methods in mice bearing Lewis lung carcinoma (LLC). It was demonstrated that nanoparticles (NP1) synthesized using 1-decanethiol exhibit selective accumulation in the tumor, opening up prospects for their application in fluorescence diagnosis and imaging of affected tissues 开发肿瘤疾病诊断与治疗的新方法仍是现代医学的核心任务之一。光动力疗法 PDT 是一种前景广阔的无创治疗方法 但其疗效取决于光敏剂 而许多光敏剂 如四苯基卟啉锌 ZnTPP 具有疏水性 限制了其实际应用。本文描述了基于N-乙烯基吡咯烷酮 VP 的亲双性三元共聚物的合成 用于构建递送ZnTPP的水溶性纳米级系统 纳米粒 NPs 。对所得纳米粒进行了表征 并研究了其在模型介质中的稳定性。采用in vivo和ex vivo荧光成像方法 在接种Lewis肺癌 LLC 的小鼠体内研究 chor 纳米粒的生物分布。结果表明 使用1-癸硫醇合成的纳米粒 NP1 表现出在肿瘤中的选择性蓄积 为其在病变组织的荧光诊断和成像中的应用开辟了前景
 
 ---
