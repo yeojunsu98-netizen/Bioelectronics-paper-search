@@ -1,25 +1,25 @@
 {
-  "run_day": "2026-11-28",
-  "report_path": "reports/2026-11-28.md",
-  "csv_path": "reports/2026-11-28.csv",
-  "new_candidate_count": 356,
-  "fetched_count": 2456,
+  "run_day": "2026-11-29",
+  "report_path": "reports/2026-11-29.md",
+  "csv_path": "reports/2026-11-29.csv",
+  "new_candidate_count": 306,
+  "fetched_count": 1541,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 1,
+    "Semantic Scholar": 8,
     "Crossref": 27,
     "arXiv": 27
   },
   "source_record_counts": {
-    "Semantic Scholar": 9,
-    "Crossref": 2447,
+    "Semantic Scholar": 12,
+    "Crossref": 1529,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'organic bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'organic electrochemical transistor' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+electrochemical+transistor&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
   },
   "health_degraded": true,
-  "kept_count": 14,
+  "kept_count": 3,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
