@@ -1,26 +1,26 @@
 {
-  "run_day": "2026-12-02",
-  "report_path": "reports/2026-12-02.md",
-  "csv_path": "reports/2026-12-02.csv",
-  "new_candidate_count": 191,
-  "fetched_count": 646,
+  "run_day": "2026-12-03",
+  "report_path": "reports/2026-12-03.md",
+  "csv_path": "reports/2026-12-03.csv",
+  "new_candidate_count": 83,
+  "fetched_count": 271,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 5,
+    "Semantic Scholar": 1,
     "Crossref": 27,
-    "arXiv": 0
+    "arXiv": 17
   },
   "source_record_counts": {
-    "Semantic Scholar": 14,
-    "Crossref": 632,
+    "Semantic Scholar": 0,
+    "Crossref": 271,
     "arXiv": 0
   },
   "source_errors": {
-    "arXiv": "arXiv query 'bioelectronics' failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=all%3A%22bioelectronics%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-    "Semantic Scholar": "Semantic Scholar query 'implantable bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=implantable+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'organic bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc",
+    "arXiv": "arXiv query 'molecular imaging fluorescence' failed: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22molecular+imaging+fluorescence%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending"
   },
   "health_degraded": true,
-  "kept_count": 41,
+  "kept_count": 13,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
