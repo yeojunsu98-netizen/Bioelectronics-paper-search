@@ -1,25 +1,26 @@
 {
-  "run_day": "2026-12-05",
-  "report_path": "reports/2026-12-05.md",
-  "csv_path": "reports/2026-12-05.csv",
-  "new_candidate_count": 48,
-  "fetched_count": 222,
+  "run_day": "2026-12-06",
+  "report_path": "reports/2026-12-06.md",
+  "csv_path": "reports/2026-12-06.csv",
+  "new_candidate_count": 65,
+  "fetched_count": 166,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 16,
+    "Semantic Scholar": 1,
     "Crossref": 27,
-    "arXiv": 27
+    "arXiv": 1
   },
   "source_record_counts": {
-    "Semantic Scholar": 5,
-    "Crossref": 217,
+    "Semantic Scholar": 0,
+    "Crossref": 166,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'fluorescence bioimaging' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=fluorescence+bioimaging&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'organic bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc",
+    "arXiv": "arXiv query 'organic bioelectronics' failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "health_degraded": true,
-  "kept_count": 4,
+  "kept_count": 2,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
