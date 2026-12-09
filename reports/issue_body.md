@@ -1,223 +1,212 @@
-# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-08
+# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-09
 
-- **New candidate records across sources:** 268
-- **Papers passing keyword filter:** 16
+- **New candidate records across sources:** 294
+- **Papers passing keyword filter:** 15
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Engineering Hysteresis in Organic Electrochemical Transistors for Multifunctional Iono‐Electronics](https://doi.org/10.1002/adma.76030)
+### 1. [Advances in Smart Conductive Hydrogels for Flexible Bioelectronics](https://doi.org/10.1002/smtd.71262)
 
-**Authors:** Debdatta Panigrahi, Sourabh Pal, Daniele Zucchelli, Christina Kousseff, Aristea Pavlou, Iain McCulloch, Paul W. M. Blom, Fabrizio Torricelli, Paschalis Gkoupidenis  
-**Venue/category:** Advanced Materials  
-**Date:** 2026-12-07  
-**DOI:** `10.1002/adma.76030`  
+**Authors:** Wentang Wang, Qinan Ban, Zhongze Gu, Hua Xu  
+**Venue/category:** Small Methods  
+**Date:** 2026-12-08  
+**DOI:** `10.1002/smtd.71262`  
 **Source(s):** Crossref  
-**Keyword score:** 61  
-**Matched:** bioelectronics, bioelectronic, organic electrochemical transistor, organic electrochemical transistors, oect, electrochemical transistor  
+**Keyword score:** 39  
+**Matched:** bioelectronics, bioelectronic, soft bioelectronics, conductive polymer, conductive hydrogel  
 
 **Abstract**
 
-ABSTRACT Organic electrochemical transistors (OECTs) are promising platforms for low‐voltage bioelectronics and neuromorphic systems because they couple ionic transport with electronic conduction. While hysteresis enables memory and adaptive functionality, existing approaches largely rely on ion trapping or slow ionic diffusion, offering limited control over the hysteretic response. Here, we introduce an ion‐specific redox engineering strategy that exploits iodide electrochemistry to generate programmable hysteresis in p‐type OECTs. Unlike conventional electrolytes, iodide uniquely induces pronounced hysteresis through oxidation to triiodide, giving rise to a redox‐enhanced electrolyte–semiconductor capacitance. Electrochemical impedance spectroscopy (EIS) and device modelling reveal that this enhanced capacitance increases the ionic time constant, causing the effective gate voltage at the electrolyte–semiconductor interface to lag behind the applied gate voltage and thereby producing hysteresis. The hysteresis is systematically tuned through gate voltage, scan rate, and temperature, and the mechanism is shown to be general across multiple p‐type polymer semiconductors. Leveraging this controllable hysteresis, we demonstrate nonvolatile memory, Schmitt‐trigger switching, edge‐triggered spike generation, and reconfigurable AND/OR logic within a single OECT‐based platform. These findings establish ion‐specific redox engineering as a general strategy for multifunctional, low‐voltage organic electronic circuits, providing a versatile platform for next‐generation bioelectronic and neuromorphic technologies.
+ABSTRACT Flexible bioelectronics form stable, close interfaces with skin and organs, enhancing physiological signal monitoring accuracy, clinical relevance, and long‐term comfort, with applications in e‐skin, wearables, and biomedical devices. Conductive hydrogels (CHs) are promising due to their tissue‐like softness, metal‐like conductivity, and biocompatibility. However, traditional CHs face limitations such as poor mechanical properties, water loss or swelling, and lack of adhesion. Recent efforts focus on smart CHs with tailored structures and compositions to meet soft bioelectronics demands. This review summarizes progress in designing and fabricating smart CHs with excellent physicochemical properties for flexible bioelectronics. It first outlines CHs classification, including electron‐dominated CHs (conductive polymer hydrogels, metal CHs, carbon‐based and MXene‐based nanomaterial CHs), ion‐dominated CHs, and ion‐electron synergistic CHs. It then discusses formation and processing methods. Next, it focuses on structural design to endow hydrogels with functions for flexible bioelectronics, including high stretchability and strength, adhesion, swelling resistance, dehydration resistance, self‐healing, and biocompatibility. Representative applications of these functionalized hydrogels are introduced. Finally, it summarizes key challenges in multifunctional integration and future research directions for smart hydrogels with customizable performance and AI integration through structural innovation.
 
 ---
 
-### 2. [Hybrid Semiconductor-Lipid Membrane Bioelectronic Interface for Impedimetric Protein Sensing](https://doi.org/10.1039/d6sd00107f)
+### 2. [High-performance carbon–silicone triboelectric nanogenerators via solvent–filler engineering for wearable bioelectronics and prospective skin-interfaced applications](https://doi.org/10.1016/j.jsamd.2026.101307)
 
-**Authors:** Srivatsan K Vasantham, Dora Zalka, Daisy Agrawal, Angelika Łepek, Navid Hussain, George Mathew, Evgeniy Boltynjuk, Surya A Singaraju, Jacek Ryl, Michael Hirtz, Jasmin Aghassi-Hagmann  
-**Venue/category:** Sensors & Diagnostics  
+**Authors:** Erfan Karimmirza, Negin Manavizadeh  
+**Venue/category:** Journal of Science: Advanced Materials and Devices  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.jsamd.2026.101307`  
+**Source(s):** Crossref  
+**Keyword score:** 29  
+**Matched:** bioelectronics, bioelectronic, wearable bioelectronics  
+
+---
+
+### 3. [A methylene blue-based dual functional fluorescent probe for sensitive detection of hypochlorous acid and its bioimaging in living cells](https://doi.org/10.1016/j.saa.2026.129242)
+
+**Authors:** Nadeem Ahmed, Muhammad Islam, Wajeeha Zareen, Ayşe Merve Şenol, Mostafa A. Ismail, Magdi E.A. Zaki, Sobhi M. Gomha, Rima D. Alharthy, Zahid Shafiq  
+**Venue/category:** Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.saa.2026.129242`  
+**Source(s):** Crossref  
+**Keyword score:** 21  
+**Matched:** bioimaging, fluorescent probe  
+
+---
+
+### 4. [Hydrogel bioelectronic interfaces: materials, nanoscale transport and translational design principles](https://doi.org/10.1039/d6na00626d)
+
+**Authors:** May-Line Grapotte, Varvara Bolikava, Cencen Wei, Yuru Liu, Conor S. Boland  
+**Venue/category:** Nanoscale Advances  
 **Date:** 2027-01-01  
-**DOI:** `10.1039/d6sd00107f`  
+**DOI:** `10.1039/d6na00626d`  
 **Source(s):** Crossref  
-**Keyword score:** 24  
-**Matched:** bioelectronic, bioelectronic interface, biosensor  
+**Keyword score:** 21  
+**Matched:** bioelectronic, bioelectronic interface  
 
 **Abstract**
 
-We present a low-volume impedimetric biosensor designed for protein detection. The device is based on a two-electrode setup contacting an inkjet-printed indium oxide (In2O3) semiconducting channel. The channel is functionalized...
+Hydrogels provide soft, hydrated interfaces between biological tissues and electronic devices, but their utility depends on combining electrical performance with stable mechanics, adhesion and hydration.
 
 ---
 
-### 3. [Smart Orthopesdic Implants Sensor Integration, Antenna Design and Wireless Biotelemetry](https://doi.org/10.5772/intechopen.1019246)
+### 5. [Ultrastable cesium lead bromide perovskite nanocrystals: fluorescent probes for precise microRNA detection and cellular fluorescence imaging](https://doi.org/10.1007/s00604-026-08602-6)
 
-**Authors:** Ildikó Péter, Alex-Barna Kacsó  
-**Venue/category:** Antennas - Novel Techniques and Modern Applications [Working Title]  
-**Date:** 2026-12-07  
-**DOI:** `10.5772/intechopen.1019246`  
+**Authors:** Menglin Long, Minqian Ruan, Siyi Yang, Yongzhong Wang, Danqun Huo, Fei Yan, Changjun J. Hou, Mei Yang  
+**Venue/category:** Microchimica Acta  
+**Date:** 2026-12-08  
+**DOI:** `10.1007/s00604-026-08602-6`  
 **Source(s):** Crossref  
-**Keyword score:** 23  
-**Matched:** bioelectronic, bioelectronic interface, conductive polymer, pedot:pss  
-
-**Abstract**
-
-The transition from conventional passive load-bearing hardware to active “smart” orthopedic implants represents a transformative milestone in modern biomaterials and clinical diagnostics. To overcome diagnostic blindness and prevent catastrophic failure modes such as aseptic loosening and periprosthetic joint infection, active bioelectronic interfaces must be incorporated directly into the surgical fixture. This comprehensive review chapter systematically explores the design principles, fabrication methodologies, and clinical utility of sensor-integrated orthopedic platforms. This chapter begins by classifying implantable sensor modalities (biochemical, electrochemical, and mechanical transducers) and elucidating their microfabrication and nanofabrication routes, including thin-film deposition, electrochemical anodization, and functional conductive polymer interfaces (e.g., PEDOT:PSS). The discussion then evaluates the specific sensor arrays best suited for in vivo bone environments – focusing on in situ pH, temperature, local strain, and electrochemical impedance spectroscopy (EIS) monitoring. Crucially, the text analyzes the engineering paradigms required for physical integration: comparing surface-bound functional coatings, hermetically sealed internal titanium cavities, and conformal multilayer assemblies. Because bulk titanium acts as an electromagnetic shield that obstructs signal egress, special emphasis is placed on dielectric transmission windows and embedded antenna topologies (e.g., slot apertures and miniature planar inverted-F antennas) that enable robust RF telemetry through lossy biological tissues. Finally, this work synthesizes the clinical dividends of these intelligent systems, illustrating how proactive in situ monitoring facilitates real-time tracking of osseointegration, early biofilm interception, and personalized rehabilitation.
+**Keyword score:** 18  
+**Matched:** fluorescence imaging, fluorescent probe  
 
 ---
 
-### 4. [Author Correction: Bioresorbable batteries for transient ingestible bioelectronics](https://doi.org/10.1038/s44286-026-00511-y)
+### 6. [Structure-licensed dual-signal biosensor for high-fidelity and broad-range detection of junction-defined circRNA in diabetic foot ulcers](https://doi.org/10.1016/j.bios.2026.119491)
 
-**Authors:** Mehmet Girayhan Say, Ada Erus, Leeban Morgan, Yubin Cai, Injoo Moon, Young-Geun Park, Brady DeBruyn, Ziliang Kang, Alaz Cig, Krishna Parvataneni, Outman Akouissi, Olivia Girand et al.  
-**Venue/category:** Nature Chemical Engineering  
-**Date:** 2026-12-07  
-**DOI:** `10.1038/s44286-026-00511-y`  
-**Source(s):** Crossref  
-**Keyword score:** 19  
-**Matched:** bioelectronics, bioelectronic  
-
----
-
-### 5. [Selective detectability of Tau species: A framework for next-generation Tau biosensors](https://doi.org/10.1016/j.bios.2026.119487)
-
-**Authors:** Eva D. Ruiz-Ortega, Josué Juárez, Omar Peñuñuri-Miranda, Amed Gallegos-Tabanico, Leonardo Ibor Ruiz-Ortega, Agata Adamczyk, Paul Zavala-Rivera  
+**Authors:** Ye Tian, Xinxi Li, ZaiYing Yeerbao, Xiangxiang Ru, Lei Zhang, Halimulati Muertizha, Zhenwei Yang, Huguo Wang  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119487`  
+**DOI:** `10.1016/j.bios.2026.119491`  
 **Source(s):** Crossref  
 **Keyword score:** 17  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 6. [Proximity-activated DNA ligation enables sub-picogram multiplex protein detection in Alzheimer's disease](https://doi.org/10.1016/j.bios.2026.119477)
+### 7. [Fluorine induced enhancement of peroxidase like activity of Fe-MOF for smartphone-assisted visually ultra-sensitive detection of carbosulfan](https://doi.org/10.1016/j.bios.2026.119498)
 
-**Authors:** Wenxing Li, Hongquan Gou, Rongkai Cai, Hao Zhang, Danyu Tian, Mingjin Zhu, Xinyi Zheng, Juan Deng, Dongsheng Mao, Zhiqiang Zhu, Yilin Yan  
+**Authors:** Yuxuan Liu, Yi He, Zijun Wang, Jinxiao Wu, Liwei Zhu  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119477`  
+**DOI:** `10.1016/j.bios.2026.119498`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 7. [Microneedles-coupled programmable laser-printed electrochemical sensing chip for pretreatment-free onsite detection of multiple systemic pesticides](https://doi.org/10.1016/j.bios.2026.119489)
+### 8. [Additively manufactured solid-contact reference electrode for aqueous electrochemical sensing](https://doi.org/10.1016/j.bios.2026.119490)
 
-**Authors:** Jiahui Zhao, Yuankang Li, Yuanling Bing, Lei Ge, Feng Li, Xiaojuan Liu  
+**Authors:** Sarah Farahani, Dalton L. Glasco, Nathaniel H. Hille, William T. McLeod, Mohamed K. Abd El-Rahman, Jeffrey G. Bell  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119489`  
+**DOI:** `10.1016/j.bios.2026.119490`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 8. [From Fungal Biomass to Functional Chitosan: A Green Route to Low-Molecular-Weight Polymers via Aspergillus Niger Fermentation](https://doi.org/10.47363/jbber/2026(4)153)
+### 9. [Fully Hydrogel-Based Triboelectric Nanogenerators with a Patterned Active Layer and Conductive Hydrogel Electrodes](https://doi.org/10.1021/acsami.6c12528)
 
-**Authors:** Javad Chehri  
-**Venue/category:** Journal of Biosensors and Bioelectronics Research  
-**Date:** 2026-12-07  
-**DOI:** `10.47363/jbber/2026(4)153`  
+**Authors:** Raúl Torre-San Emeterio, Ane García-García, Estíbaliz Hernáez-Laviña, Inari Badillo, Jose Luis Vilas-Vilela, Leyre Pérez-Álvarez, Ana Catarina Lopes  
+**Venue/category:** ACS Applied Materials & Interfaces  
+**Date:** 2026-12-09  
+**DOI:** `10.1021/acsami.6c12528`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
+**Matched:** hydrogel electrode, conductive hydrogel  
 
 **Abstract**
 
-This research pioneers a sustainable, biotechnological approach for producing low-molecular-weight chitosan (LMWC) using Aspergillus niger as an eco-friendly alternative to traditional crustacean sources. It systematically optimized fungal fermentation parametersincluding temperature (30°C), pH (6.0), agitation speed (120-140 rpm), and nutrient composition to maximize biomass yield (9.3 g/L) in a tailored liquid medium. Chitin was extracted from fungal biomass through innovative chemical and enzymatic methods, with the enzymatic process (using lysozyme/snailase for cell disruption and trypsin for protein removal) demonstrating superior efficiency, yielding 22.3% chitin versus 20% chemically. Chitosan production was achieved via chemical deacetylation (71% DD) and enzymatic deacetylation using chitin deacetylase (74.3% DD at 1500 U/100g biomass). Subsequent depolymerization to LMWC employed H2O2 (chemical) or kytozyme (enzymatic), reducing molecular weight to 5-19 kDa. The enzymatic route consistently outperformed chemical methods, yielding 13% chitosan (vs. 11%) with enhanced solubility and lower ash/moisture content. Comprehensive characterization including FTIR, XRD, CD spectroscopy and viscometry confirmed the structural integrity, crystallinity reduction, and functional properties of fungal-derived chitosan.
+Abstract In the search for flexible electronics for applications in medicine, wearables, and robotics, triboelectric nanogenerators (TENGs) stand out for their ability to generate energy through friction. Hydrogel-based TENGs are especially promising, as they can adapt to irregular surfaces and body motion, and allow easy patterning, which are important parameters when used as active materials in TENGs. Moreover, they can be electrically conductive, which is essential when employed as electrodes. This work develops patterned hydrogel-based TENGs using polyacrylamide (PAM) as a tribopositive layer and analyzes the influence of the patterned geometries (square, spherical, pyramidal, and flat) on their triboelectric response. Data show that patterning significantly enhances electric output. The square-patterned hydrogel TENG exhibits a current value 190% higher than that of the flat-based TENG, while the spherical and pyramidal designs show increases in short-circuit current of 742 and 635%, respectively, relative to the same reference. The optimal configuration reached a power density of 3.4 mW/m2 at a load resistance of 20 MΩ. To improve the flexibility of the TENG, conductive hydrogels of polyacrylamide and polyacrylic acid (doped with ferric ions or polyaniline) were incorporated as soft electrodes, replacing conventional metal electrodes. Although the output current decreased due to the lower conductivity of the hydrogels, the effective power generation (similar to that of the copper electrode for the hydrogel doped with PAni) and mechanical resilience of the TENGs were confirmed. Real-time demonstrations using human motion proved the responsiveness of these fully flexible and metal-free TENGs and their viability as wearable energy-harvesting devices.
 
 ---
 
-### 9. [A Fatigue-Resistant and Anti-Freezing Nanocellulose-Enhanced Ionic Conductive Hydrogel Based on Multiple Hydrogen Bonding for Flexible Strain Sensors](https://doi.org/10.3390/gels12121121)
+### 10. [Development of Carbon Black/ VHB-Based Flexible Sensor for Measuring Subtle Deformation](https://doi.org/10.1115/imece-india2026-189627)
 
-**Authors:** Ya Lu, Kai Wang, Zhiyan Feng, Dongyang Wang, Xing Qin, Huixiang Wang  
-**Venue/category:** Gels  
-**Date:** 2026-12-07  
-**DOI:** `10.3390/gels12121121`  
+**Authors:** Tejasvi Anant, Dhananjay Sahu, Om Prakash Prabhakar, Raj Kumar Sahu  
+**Venue/category:** Volume 2: Advanced Materials  
+**Date:** 2026-12-08  
+**DOI:** `10.1115/imece-india2026-189627`  
 **Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** conductive hydrogel, electronic skin  
+**Keyword score:** 15  
+**Matched:** biointegrated electronics, biointegrated  
 
 **Abstract**
 
-Flexible strain sensors hold broad prospects in electronic skin and wearable motion monitoring. However, integrating high toughness, fatigue resistance, and anti-freezing properties into a single hydrogel sensor remains a challenge. Herein, a nanocellulose-reinforced ionic conductive hydrogel is designed via freezing–thawing treatment, in situ polymerization, and ionic impregnation. The dynamic hydrogen bonds between TEMPO-oxidized cellulose nanofibers (TOCNFs) and the polyvinyl alcohol-polyacrylamide (PVA-PAM) matrix effectively dissipate energy, significantly enhancing fatigue resistance. The optimized hydrogel achieves a high tensile strength (101.8 kPa), elongation at break (264.2%), and toughness (153.8 kJ m−3). Furthermore, lithium chloride (LiCl) provides excellent ionic conductivity, and its strong hydration effect inhibits ice crystal formation, enabling outstanding anti-freezing performance. The assembled sensor accurately distinguishes different strain levels and outputs stable, low-hysteresis signals during long-term human joint motion monitoring, even in sub-zero environments. This work provides a green strategy for developing wearable sensors with high toughness, fatigue resistance, and extreme environmental tolerance.
+Abstract Rapid progress in flexible and wearable electronics has accelerated the demand for strain sensors possessing high sensitivity, mechanical durability, and reliable deformation tracking under complex loading conditions. However, maintaining a synergistic balance between electrical conductivity, structural compliance, and cyclic stability continues to limit sensor performance. Moreover, the coupled influence of electrode geometry and conductive filler networks remains inadequately investigated, creating a significant gap in advanced flexible sensing technologies. In present work, a VHB-based flexible strain sensor incorporating carbon black (CB) conductive coatings has been developed through direct deposition onto the elastomeric substrate, enabling efficient electron transport and effective strain transduction. Simultaneously, engineered electrode geometries including linear, serpentine, square, triangular, and trapezoidal patterns facilitate tunable electromechanical behavior during stretching. Synergistic integration of conductive coatings with optimized electrode architectures enhances sensitivity, minimizes hysteresis, suppresses signal drift under cyclic deformation, and preserves electrical continuity by delaying crack propagation. Trapezoidal and square geometries exhibited elevated resistance ranges of approximately ∼ 2.5–3.6 × 108 Ω, indicating superior sensitivity, whereas serpentine and linear configurations maintained lower resistance levels of approximately ∼ 106–107 Ω, reflecting enhanced conductivity with comparatively reduced sensitivity. Excellent responsiveness toward subtle physiological deformation highlights strong potential for wearable healthcare systems, soft robotics, and biointegrated electronics.
 
 ---
 
-### 10. [An iontronic pressure sensor for assisted correction of asymmetric shoulder height](https://doi.org/10.1016/j.cej.2026.184982)
+### 11. [A fluorescence imaging-based method for microalgal biomass quantification in activated sludge–microalgae mixed cultures](https://doi.org/10.1016/j.biortech.2026.136424)
 
-**Authors:** Xi Wang, Chengxi Guo, Zhuang Su, Fengsi Liu, Xi Zhang, Ningning Bai, Weidong Wang  
-**Venue/category:** Chemical Engineering Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.184982`  
+**Authors:** Ranbin Liu, Shuai Wang, Dingrong Han, Xiaodi Hao  
+**Venue/category:** Bioresource Technology  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.biortech.2026.136424`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
-**Matched:** iontronic  
+**Matched:** fluorescence imaging  
 
 ---
 
-### 11. [Longitudinal Changes in Redox- and Immune-Related Biomarkers and Cortisol During Low-Intensity Multi-Frequency Bioelectronic Stimulation in Aged Dogs: An Exploratory Pilot Study](https://doi.org/10.20944/preprints202609.1190.v2)
+### 12. [Correction to “Lighting Up Arginine Metabolism Dynamics in Neural Differentiation through Ratiometric Fluorescence Imaging”](https://doi.org/10.1021/jacs.6c22515)
 
-**Authors:** Eun-Sook Yoo, Young-Kwan Choi, Eun-Hee You  
-**Date:** 2026-12-07  
-**DOI:** `10.20944/preprints202609.1190.v2`  
+**Authors:** Jin Yan, Yuxiao Mei, Yudan Zhao, Yang Tian  
+**Venue/category:** Journal of the American Chemical Society  
+**Date:** 2026-12-08  
+**DOI:** `10.1021/jacs.6c22515`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
-**Matched:** bioelectronic  
-
-**Abstract**
-
-Aging is associated with chronic low-grade inflammation, altered redox regulation, and changes in hypothalamic–pituitary–adrenal axis activity. This exploratory single-arm pilot study evaluated feasibility, safety, and longitudinal biomarker changes during low-intensity multi-frequency bioelectronic stimulation in six clinically healthy aged dogs (8–11 years). The intervention was conducted for 15 weeks using the QTVeterP/G platform. Routine application was performed daily for 4 h (08:00–12:00) using an animal-use mat installed in each dog’s kennel; a contact-type abdominal belt was used during scheduled analysis and reassessment procedures as an alternative interface for delivery of the same predefined program. Blood was collected at weeks 0, 5, 10, and 15. Hematology and plasma biochemistry were used for safety assessment. Expression of SOD1, GPX1, IL-1β, IL-6, TNF-α, IL-2, and IL-10 was evaluated in the peripheral blood leukocyte fraction, and plasma SOD1, GPX1, and cortisol were measured by ELISA. Longitudinal changes were analyzed using linear mixed-effects models with time as a fixed effect and dog ID as a random effect. No serious adverse events or consistent biochemical toxicity signals were observed. Significant longitudinal changes were reported for lymphocyte percentage (p
+**Matched:** fluorescence imaging  
 
 ---
 
-### 12. [Theoretical study on the effect of eight-membered ring modification on the luminescent and circularly polarized properties of thermally activated delayed fluorescence molecules](https://doi.org/10.1016/j.chemphys.2026.113610)
+### 13. [Spiderweb‐Inspired Conformable Stretchable Electronic Skin for Tactile Force and Softness Perception (Adv. Funct. Mater. 98/2026)](https://doi.org/10.1002/adfm.79768)
 
-**Authors:** Jing Li, Yiquan Wang, Jianzhong Fan, A.J.C. Varandas, Satrajit Adhikari, Kai Zhang  
-**Venue/category:** Chemical Physics  
-**Date:** 2027-04-01  
-**DOI:** `10.1016/j.chemphys.2026.113610`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** thermally activated delayed fluorescence  
-
----
-
-### 13. [Silver-coated PU textile-reinforced hydrogel electronic skin with ultrafast response and durable strain monitoring](https://doi.org/10.1016/j.materresbull.2026.114599)
-
-**Authors:** Liang Li, Shanhe Wang, Jiale Fan, Xule Duan, Yongqiang Wang, Yuanyuan Zhang, Xilin Liao, Shujing Li, Rangtong Liu  
-**Venue/category:** Materials Research Bulletin  
-**Date:** 2027-04-01  
-**DOI:** `10.1016/j.materresbull.2026.114599`  
+**Authors:** Ketong Gao, Haruki Nakamura, Atsushi Nitta, Naruhito Seimiya, Yanpeng Li, Yan Xuan, Kuniharu Takei  
+**Venue/category:** Advanced Functional Materials  
+**Date:** 2026-12-08  
+**DOI:** `10.1002/adfm.79768`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
 **Matched:** electronic skin  
 
 ---
 
-### 14. [Light-assisted PEDOT:PSS-Ti3C2Tx hybrid sensor for dual optical-electrical humidity detection](https://doi.org/10.1016/j.cej.2026.182604)
+### 14. [Site-Specific Cytokine Conjugation Endows Gelatin Hydrogel Nonwoven Scaffolds with Immunomodulatory Activity](https://doi.org/10.1021/acsbiomaterials.6c01269)
 
-**Authors:** Hyungik Choi, Jung Mi Im, Dae Ho Park, Akash Gupta, Sahn Nahm, Yoonsoo Han, Yong Il Park, Gil Ju Lee, Hyeonghun Kim  
-**Venue/category:** Chemical Engineering Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.182604`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** pedot:pss  
-
----
-
-### 15. [Low-crosstalk triboelectric-thermoresistive bimodal sensor based on conductive hydrogel for force and temperature sensing](https://doi.org/10.1038/s41528-026-00667-w)
-
-**Authors:** Chenyu Fang, Yuxuan Xing, Wenwen Su, Qiuxia Feng, Su Zhang, Jiaqi Xu, Leilei Zhao  
-**Venue/category:** npj Flexible Electronics  
+**Authors:** Gennosuke Takekawa, Yuji Yamazaki, Yoshiyuki Kagawa, Eri Taguchi, Takeaki Shibata, Keiji Uehara, Yasuhiko Tabata, Akifumi Kato  
+**Venue/category:** ACS Biomaterials Science & Engineering  
 **Date:** 2026-12-08  
-**DOI:** `10.1038/s41528-026-00667-w`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** conductive hydrogel  
-
----
-
-### 16. [Electrophysiology-calibrated optical sensing enables wearable, multimodal monitoring of myoelectric activity and proteins in sweat](https://doi.org/10.1038/s41467-026-80218-z)
-
-**Authors:** Youjiang Zhao, Linqi Shi, Guixing Wang, Xijian Qian, Zuyao Wang, Shenfei Zong, Lei Wu, Kuo Yang, Zhuyuan Wang  
-**Venue/category:** Nature Communications  
-**Date:** 2026-12-07  
-**DOI:** `10.1038/s41467-026-80218-z`  
+**DOI:** `10.1021/acsbiomaterials.6c01269`  
 **Source(s):** Crossref  
 **Keyword score:** 6  
-**Matched:** electrophysiology  
+**Matched:** fluorescence imaging  
+
+**Abstract**
+
+Abstract Gelatin hydrogel nonwoven fabrics, such as Genocel, are highly porous three-dimensional gelatin scaffolds that support cell infiltration and neovascularization, making them attractive candidates for skin substitute applications. Although Genocel provides a favorable structural microenvironment for tissue regeneration, strategies for functionalizing the scaffold with immunomodulatory cues that direct macrophage phenotypes have not been fully explored. Here, we developed interleukin-4 (IL-4)-functionalized Genocel (IL-4-Gel) by site-specific conjugation of IL-4 monomeric Fc fusion protein (IL-4/mFc) to the scaffold via a click chemistry-based strategy. This design was intended to confer immunomodulatory activity to Genocel and thereby enhance its tissue-regenerative potential. The conjugated IL-4 retained its biological activity and effectively induced M2-like macrophage polarization of both naïve (M0) and proinflammatory (M1) macrophages in vitro. Transcriptomic analysis revealed that macrophages cultured on IL-4-Gel exhibited gene expression profiles distinct from those induced by soluble IL-4 or unmodified Genocel, with enhanced expression of canonical M2 markers and tissue repair-associated genes, including IGF-1. In vivo fluorescence imaging demonstrated that conjugated IL-4 remained localized at the implantation site for more than 1 week. In a murine full-thickness skin defect model, histological analysis showed that the IL-4-Gel significantly enhanced granulation tissue formation during the proliferative phase of wound healing. These findings demonstrate that site-specific cytokine immobilization can endow a gelatin-based scaffold with immunomodulatory activity and enhance reparative tissue responses. Overall, this work demonstrates a cell-instructive gelatin scaffold platform that integrates site-specific protein engineering with biomaterial surface functionalization to locally modulate the immune microenvironment and support tissue repair.
+
+---
+
+### 15. [Nitrophenyl Side Groups Mediate Fluorescence Quenching in a Conjugated Polymer](https://doi.org/10.1021/acspolymersau.6c00229)
+
+**Authors:** André J. van der Vlies, Po-yu Chen, Hemant P. Yennawar, Peyman Asghari-Rad, Hojong Kim, Enrique D. Gomez, Urara Hasegawa  
+**Venue/category:** ACS Polymers Au  
+**Date:** 2026-12-08  
+**DOI:** `10.1021/acspolymersau.6c00229`  
+**Source(s):** Crossref  
+**Keyword score:** 6  
+**Matched:** fluorescent probe  
+
+**Abstract**
+
+Abstract Conjugated polymers (CPs), featuring extended π-conjugated backbones, exhibit intrinsic fluorescence and are attractive scaffolds for fluorescence-based sensing. However, most CP-based sensors rely on analyte-specific molecular designs, limiting their general applicability. Nitrophenyl (PhNO2) groups are widely employed as quenchers in small-molecule fluorescent probes. In such systems, fluorescence is suppressed in the presence of the PhNO2 unit, while analyte-induced transformation or removal of this quenching group restores emission, enabling turn-on detection. Inspired by this strategy, we developed a modular CP-based turn-on fluorescence platform in which the polymer backbone serves as the fluorophore and PhNO2 side groups act as quenchers. A series of CPs was prepared by a post-functionalization of a CP consisting of 4-(thiophen-3-yl)phenol and indaceno[1,2-b:5,6-b′]dithiophene with phenyl benzoate groups bearing different substituents, and their optical and electrochemical properties were systematically investigated. Polymers bearing phenyl nitrobenzoate groups exhibited pronounced fluorescence quenching, whereas polymers containing other phenyl benzoate substituents remained highly emissive. Furthermore, fluorescence of polymers bearing phenyl nitrobenzoate groups was restored upon removal of the quencher by transesterification with benzyl alcohol. Given the broad structural diversity of PhNO2-containing quenching groups, these findings provide a generalizable proof-of-concept for engineering reaction-responsive CPs as adaptable turn-on sensing platforms.
 
 ---
