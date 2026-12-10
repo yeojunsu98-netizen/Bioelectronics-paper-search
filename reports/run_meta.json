@@ -1,22 +1,22 @@
 {
-  "run_day": "2026-12-09",
-  "report_path": "reports/2026-12-09.md",
-  "csv_path": "reports/2026-12-09.csv",
-  "new_candidate_count": 294,
-  "fetched_count": 1103,
+  "run_day": "2026-12-10",
+  "report_path": "reports/2026-12-10.md",
+  "csv_path": "reports/2026-12-10.csv",
+  "new_candidate_count": 96,
+  "fetched_count": 716,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 0,
+    "Semantic Scholar": 1,
     "Crossref": 27,
     "arXiv": 27
   },
   "source_record_counts": {
-    "Semantic Scholar": 0,
-    "Crossref": 1103,
+    "Semantic Scholar": 1,
+    "Crossref": 715,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'organic bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
   },
   "health_degraded": true,
   "kept_count": 15,
