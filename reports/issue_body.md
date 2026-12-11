@@ -1,213 +1,268 @@
-# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-10
+# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-11
 
-- **New candidate records across sources:** 96
-- **Papers passing keyword filter:** 15
+- **New candidate records across sources:** 120
+- **Papers passing keyword filter:** 19
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Unlocking NIR-II Fluorescence from an FDA-Approved Triarylmethane DyeIsosulfan Blue for Surgical Navigation](https://doi.org/10.1021/acs.jmedchem.6c01987)
+### 1. [π-Bridge engineering of NIR-II fluorophore nanoparticles for high-contrast bioimaging and image-guided surgery](https://doi.org/10.1039/d6sc05521d)
 
-**Authors:** Zhao Fang, Xinxing Li, Lingling Liu, Shuang Hu, Xiangyu Zheng, Hao Chen  
-**Venue/category:** Journal of Medicinal Chemistry  
-**Date:** 2026-12-09  
-**DOI:** `10.1021/acs.jmedchem.6c01987`  
+**Authors:** Weigeng Huang, Danmin Lin, Jun Zhu, Jiayi Chen, Shilin Chen, Hongxuan Liang, Dingyuan Yan, Dong Wang, Ben Zhong Tang  
+**Venue/category:** Chemical Science  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6sc05521d`  
 **Source(s):** Crossref  
-**Keyword score:** 20  
-**Matched:** nir-ii, second near-infrared  
+**Keyword score:** 24  
+**Matched:** bioimaging, nir-ii  
 
 **Abstract**
 
-Abstract Despite the well-established advantages of imaging in the second near-infrared window (NIR-II, 900−1700 nm), clinical implementation of NIR-II fluorescence-guided surgery relies on only two FDA-approved dyes: indocyanine green (ICG) and methylene blue. Here, we report that isosulfan blue, an FDA-approved triarylmethane dye long used as a visible lymphatic stain, exhibits previously unrecognized NIR-II fluorescence that can be harnessed for surgical navigation. Exploiting this activated fluorescence, isosulfan blue enables NIR-II lymphography with only 1/176 of the conventional dose required for visible lymphatic staining and provides higher gallbladder-to-liver contrast than ICG. Furthermore, in a cholestatic liver injury model, isosulfan blue sensitively reveals impaired hepatobiliary clearance, extending its utility from structural navigation to functional assessment. Importantly, this discovery establishes the triarylmethane family, a century-old dye class, as a structurally distinct NIR-II fluorophore scaffold, while the clinical dye repurposing strategy demonstrated here offers a pragmatic pathway for rapidly expanding the NIR-II tracer armamentarium.
+A synergistic molecular design reconciles π-conjugation preservation with π–π stacking suppression, enabling ultrabright aqueous nanoparticles for high-resolution dynamic vascular mapping, precise tumor imaging, and fluorescence-guided resection.
 
 ---
 
-### 2. [Hydrogel-Based Flexible Neural Interfaces for BrainComputer Interfaces and Neurorehabilitation: A Review](https://doi.org/10.1021/acspolymersau.6c00133.s001)
+### 2. [AI-assisted digital SERS biosensor for robust serum L-kynurenine quantification in radiation enteritis](https://doi.org/10.1016/j.bios.2026.119510)
 
-**Date:** 2026-12-09  
-**DOI:** `10.1021/acspolymersau.6c00133.s001`  
-**Source(s):** Crossref  
-**Keyword score:** 20  
-**Matched:** neural interface, neural interfaces  
-
----
-
-### 3. [Development of an amperometric biosensor system for the simultaneous determination of AST and ALT activity](https://doi.org/10.1016/j.bios.2026.119496)
-
-**Authors:** Yevhen Vakhovskyі, Daryna Mruga, Serhii Dzyadevych, Oleksandr Soldatkin  
+**Authors:** Jingyuan Shao, Guangyao Huang, Yue Fang, Liujie Hou, Wen Cao, Ying Wang, Sensen Hao, Nan Liu, Mancun Zhao, Yujie Cheng, Wei Zhou, Hongzhi Wang  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119496`  
+**DOI:** `10.1016/j.bios.2026.119510`  
 **Source(s):** Crossref  
 **Keyword score:** 17  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 4. [PFS externalization enables programmable Cas12a2 sensing of miRNA](https://doi.org/10.1016/j.bios.2026.119499)
+### 3. [A novel anisotropic hydrogel electrolyte-based ECL biosensor for miR396a-3p detection in ginseng-derived extracellular vesicles](https://doi.org/10.1016/j.bios.2026.119506)
 
-**Authors:** Ze Fan, Xiaoyun Yin, Minghao Ma, Bin Du, Zhaoyang Tong  
+**Authors:** Xuhang Yin, Tszyin Poon, Jianhui Lv, Fangyan Ji, Yameng Li, Qiang Ma  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119499`  
+**DOI:** `10.1016/j.bios.2026.119506`  
+**Source(s):** Crossref  
+**Keyword score:** 17  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 4. [Semiconductor-enhanced Raman platform based on Cu2O@Cu-TCPP p-n heterojunction for multiplex colorectal cancer-related fecal DNA analysis](https://doi.org/10.1016/j.bios.2026.119502)
+
+**Authors:** Wanyue Tong, Qing Liu, Jiaxin Zhou, Haoran Zhu, Yuankun Cai, Enduo Feng, Tingting Zheng  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119502`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 5. [Dual-signal fiber-optic sensor for localized oxygen and temperature sensing in respiratory disease](https://doi.org/10.1016/j.bios.2026.119494)
+### 5. [Ratiometric near-infrared hemicyanine probes enable discriminative imaging of cerebral AChE and BChE dynamics for pentylenetetrazole-induced epileptic brain visualization](https://doi.org/10.1016/j.bios.2026.119509)
 
-**Authors:** Ni Lan, Zesen Li, Junqiu Long, Weikang Chen, Chiara Mulè, Cun Li, Ya Zhang, Yang Ran, Andrea Cusano, Bai-Ou Guan  
+**Authors:** Zan Li, Yuerui Kong, Huijin Feng, Shuxin Yin, Yue Yan, Fulin Zhu, Kaifeng Wang, Jiangkun Tan, Binghuan Huang, Lingxin Chen, Jinmao You  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119494`  
+**DOI:** `10.1016/j.bios.2026.119509`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 6. [Hydrogel–Electromagnetic Biohybrid Systems Direct Neural Morphogenesis across Central and Peripheral Systems](https://doi.org/10.21203/rs.3.rs-11715834/v1)
+### 6. [Label-free SERS reveals distinct multidrug resistance mechanisms in A549 lung cancer cells induced by benzo[a]pyrene, catechol, and doxorubicin](https://doi.org/10.1016/j.bios.2026.119503)
 
-**Authors:** Bjarke Nørrehvedde Jensen, Tong Tong, Yun Tang, Grith Skovborg, Yuge Zhang, Kjeld Kaj Klompmaker, Cecillie Linneberg Matthiesen, Jens Toft Eschen, Kirstine Juul Elbaek, Yuting Wang, Lone Tjener Pallesen, Zhitong Li et al.  
-**Date:** 2026-12-09  
-**DOI:** `10.21203/rs.3.rs-11715834/v1`  
+**Authors:** Xiaoqiang Li, Hao Shen, Jian Yin  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119503`  
 **Source(s):** Crossref  
-**Keyword score:** 14  
-**Matched:** bioelectronic, bioelectronic interface  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 7. [CRISPR-gated photothermal-thermoelectric coupling for attomolar nucleic acid detection](https://doi.org/10.1016/j.bios.2026.119493)
+
+**Authors:** Ming Gao, Xinyi Yang, Yueyuan Cai, Jingtian Chi, Xiaoyue Zhang, Yunli Zhou, Yedan Liu, Yijun Xu, Meng Qiu  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119493`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 8. [A programmable nucleic acid–peptide molecular switch for direct imaging of protein activation in living cells](https://doi.org/10.1016/j.bios.2026.119500)
+
+**Authors:** Haoran Chen, Wenjing Tang, Kai Zhou, Zixuan Chen, Jun-Jie Zhu  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119500`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 9. [Electrostatic Interaction Induced Interpenetrating Polymeric Networks of PANi Hybrid Hydrogel for Flexible Supercapacitors](https://doi.org/10.1021/acsaem.6c02004)
+
+**Authors:** Rui Wang, Qiaobo Wang, Didi Zhang, Yu Xue  
+**Venue/category:** ACS Applied Energy Materials  
+**Date:** 2026-12-10  
+**DOI:** `10.1021/acsaem.6c02004`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** conducting polymer, pedot:pss, hydrogel electrode  
 
 **Abstract**
 
-Abstract Biohybrid materials that integrate structural and bioelectronic cues across multiple length scales offer new opportunities to regulate neural development and repair. Here, we present a hybrid hydrogel-electromagnetic stimulation platform that intrinsically combines a three-dimensional hierarchically anisotropic architecture with wireless bioelectronic modulation. The system integrates FLight-bioprinted hydrogel microfilaments with a melt-electrowritten anisotropic electromagnetic stimulator to direct neural morphogenesis across central and peripheral nervous systems at both cellular and tissue scales. In the central nervous system, the soft anisotropic microfilaments promoted βIII-tubulin-positive neurite outgrowth from patient-derived human cortical tissue, while wireless electromagnetic stimulation further enhanced functional networking between hippocampal neurospheres along the microfilaments. In the peripheral nervous system, the platform guided dorsal root ganglion neurite alignment in vitro and, when configured as a nerve conduit, promoted coordinated regeneration across critical-sized rat sciatic nerve defects, resulting in improved axonal guidance, remyelination, and functional recovery. Collectively, these findings demonstrate how the intrinsic integration of soft anisotropic biomaterials with programmable wireless bioelectronic stimulation enables non-invasive regulation of neural morphogenesis. This multiscale biohybrid strategy establishes a framework for next-generation bioelectronic interfaces and regenerative therapies designed to restore neural structure and function.
+Abstract The development of flexible energy storage equipment capable of withstanding long-term mechanical deformation is critical for advancing wearable electronics. Conducting polymer (CP) hydrogels, with their superior deformability, high ionic conductivity, electrochemical activity, and tunable hierarchical nanostructures, represent an ideal platform for flexible supercapacitors. However, the weak interaction between CP and hydrogel matrix polymers undermines the structural integrity of the hydrogel framework, compromising long-term operational stability. Herein, we report the design and fabrication of a mechanically robust polyaniline (PANi) hydrogel with interpenetrating polymeric networks for high-performance flexible supercapacitors. The PANi hydrogels are synthesized inside the poly(vinyl alcohol) (PVA) matrix polymer, utilizing the electrostatic interaction between negatively charged SO3– groups in PEDOT:PSS and positively charged PANi chains formed during the in situ oxidative polymerization process. The as-prepared P-PANi/PVA hydrogels demonstrate a high conductivity of ∼20 mS cm–1, a high specific capacitance of 490 F g–1 at 0.5 A g–1 (areal capacitance of 1.2 F cm–2 and volumetric capacitance of 9.8 F cm–3 at 1.2 mA cm–2), and exceptional cyclic strain durability, allowing them to withstand motion-induced strains and preserve electrical functionality during prolonged mechanical cycling. The exceptional performance of the P-PANi/PVA hydrogel electrode enables the fabricated supercapacitors to achieve a superior areal capacitance of 717 mF cm–2 at 2 mA cm–2 (volumetric capacitance of 3.98 F cm–3), with an impressive capacitance retention of over 80% after 5000 bending cycles. This study not only provides insights into the development of next-generation flexible electroactive electrodes but also offers a reliable power output device for wearable electronics.
 
 ---
 
-### 7. [Fluorescence imaging of gastrointestinal tumors using an EpCAM-targeting agent: a translational patient study](https://doi.org/10.1007/s00259-026-08225-2)
+### 10. [Cross-scale fluorescence imaging links H 2 O 2 to BACE1/GSK-3β-associated Aβ and tau pathology in brain iron overload](https://doi.org/10.1039/d6sc06818a)
 
-**Authors:** Judith A. Stibbe, Kim S. de Valk, Marion M. Deken, J. Sven D. Mieog, Shadhvi S. Bhairosingh, Glen C. MacDonald, Jeannick Cizeau, Arjune Premsukh, Hanzhe Dong, Stijn A.S.L.P. Crobach, Martin Pool, Taryn L. March et al.  
-**Venue/category:** European Journal of Nuclear Medicine and Molecular Imaging  
-**Date:** 2026-12-09  
-**DOI:** `10.1007/s00259-026-08225-2`  
-**Source(s):** Crossref  
-**Keyword score:** 14  
-**Matched:** fluorescence imaging, molecular imaging  
-
----
-
-### 8. [Multifunctional silver-doped N-carbon dots: investigating their antibacterial, cytotoxic, and bioimaging potential](https://doi.org/10.1039/d6ra07328j)
-
-**Authors:** Samira Khathoon Kalifathullah, Mohamed Ashik Syra, Devikala Sundaramurthy  
-**Venue/category:** RSC Advances  
+**Authors:** Cong Fang, Xiaohua Zhu, Meiling Liu, Jun Lu, Feng Liu, Haitao Li, Youyu Zhang, Bo Tang  
+**Venue/category:** Chemical Science  
 **Date:** 2027-01-01  
-**DOI:** `10.1039/d6ra07328j`  
+**DOI:** `10.1039/d6sc06818a`  
+**Source(s):** Crossref  
+**Keyword score:** 15  
+**Matched:** fluorescence imaging, fluorescent probe  
+
+**Abstract**
+
+To elucidate how brain iron overload (BIO) impairs cognition, a cross-scale fluorescent probe was developed for in situ monitoring of H 2 O 2 . It links H 2 O 2 accumulation, BACE1/GSK-3β-related Aβ and tau pathology, and cognitive impairment in BIO.
+
+---
+
+### 11. [Unlocking NIR-II Fluorescence from an FDA-Approved Triarylmethane dyeIsosulfan Blue for Surgical Navigation](https://doi.org/10.1021/acs.jmedchem.6c01987.s001)
+
+**Date:** 2026-12-10  
+**DOI:** `10.1021/acs.jmedchem.6c01987.s001`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** nir-ii  
+
+---
+
+### 12. [Synergy between Charge Transport and Thermally Activated Delayed Fluorescence by Tuning Steric and Electronic Effect](https://doi.org/10.1021/acs.macromol.6c02388)
+
+**Authors:** Ziting Zhong, Guozheng Li, Yan Zeng, Zhengsheng Qin, Ge Tang, Guanyu Xiao, Tingfeng Chen, Jue Guan, Huawei Hu, Chengjian Chen, Wei Zhang, Lijian Xu et al.  
+**Venue/category:** Macromolecules  
+**Date:** 2026-12-10  
+**DOI:** `10.1021/acs.macromol.6c02388`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** conducting polymer, thermally activated delayed fluorescence  
+
+**Abstract**
+
+Abstract The integration of high charge mobility and photoluminescence quantum yield (PLQY) in a single semiconducting polymer remains a great challenge. The traditional molecular design strategy is to copolymerize a donor with an acceptor on a conjugated polymer backbone, which will unavoidably suffer from severe competition between charge transport and photoluminescence. In this work, we proposed a synergistic strategy where the functions of charge transport and photoluminescence were separated into the main chain and side chain, respectively. A series of semiconducting polymers: BTAY, TAY, and CZAY, were synthesized by copolymerizing a diphenyl-ketone-based thermally activated delayed fluorescence (TADF) unit, AY, with benzothiadiazole (BT), thiophene (T), and carbazole (CZ) respectively. From BTAY to CZAY, the singlet−triplet energy gap (ΔEST) was decreased from 0.508 to 0.006 eV, and the charge mobility was increased from 10−4 to 10−3 cm2 V−1 s−1, due to decreased electron-withdrawing ability and reduced side chain steric hindrance, accordingly. Therefore, high-efficiency light-emitting diodes and transistors were fabricated based on CZAY with TADF characteristics, high mobility, and aggregation-induced emission (AIE). This work will offer a facile way to effectively utilize triplet-state excitons and enhance charge mobility in semiconducting polymers.
+
+---
+
+### 13. [Nonconventional Fluorescence of Hyperbranched Polysiloxanes With Tunable Emission for Bioimaging and Film Fabrication](https://doi.org/10.1002/pola.70421)
+
+**Authors:** Yuqun Du, Chenyu Zhang, Zhikang Yang, Jinye Wang, Qiaoling Li, Hongxia Yan  
+**Venue/category:** Journal of Polymer Science  
+**Date:** 2026-12-10  
+**DOI:** `10.1002/pola.70421`  
 **Source(s):** Crossref  
 **Keyword score:** 12  
 **Matched:** bioimaging  
 
 **Abstract**
 
-This research work explores the synthesis and performance of silver-decorated nitrogen-doped carbon dots (Ag@N-CDs) as a high-potency alternative for multifaceted biomedical applications.
+ABSTRACT Nonconventional fluorescent polymers have attracted significant attention due to their unique photophysical properties and broad applications. Herein, a series of hyperbranched polysiloxanes (P1–P3) were successfully synthesized, whose emission wavelength could be readily modulated from 473 to 560 nm by adjusting the degree of main‐chain unsaturation. Substitution of the simple amino side chain with ethylenediamine groups significantly enhances fluorescence performance, owing to strengthened hydrogen bonds and through‐space interactions. P1, bearing alkynyl groups in the main chains and ethylenediamine groups in the side chains, exhibits full‐color emission from blue, green, yellow, to orange‐red in solution at different excitation wavelengths. TEM and DLS results indicate that P1 assembles into larger aggregates at high concentrations, which enhances interactions between functional groups within the clusters and generates large spatial electronic delocalization. Theoretical calculations further confirm that through‐space n–n and n–π interactions facilitate spatial electronic delocalization and rigidify the molecular conformation, leading to redshifted emission. Moreover, the as‐prepared polymers exhibit promising potential for bacterial labeling and fluorescent film fabrication. This work presents a rational strategy for tuning the emission color of nonconventional luminescent polymers.
 
 ---
 
-### 9. [Molecular resolution fluorescence imaging: from Abbe to Ångström](https://doi.org/10.1039/d6cs01040g)
+### 14. [Developments and Applications of Transport of Intensity Equation Imaging and Optical Diffraction Tomography in Bioimaging](https://doi.org/10.54014/gf83-q0z2)
 
-**Authors:** Dominic A. Helmerich, Markus Sauer  
-**Venue/category:** Chemical Society Reviews  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6cs01040g`  
+**Authors:** Shane Carney  
+**Date:** 2026-12-10  
+**DOI:** `10.54014/gf83-q0z2`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** bioimaging  
+
+---
+
+### 15. [Correction: A Pyrimidine-Based Turn-On Fluorescent Probe for Highly Sensitive Detection of Copper(II) Ions in Environmental Samples: Combined Experimental and DFT Mechanistic Investigation](https://doi.org/10.1007/s10895-026-04988-x)
+
+**Authors:** Majid Farsadrooh, Ghodsi Mohammadi Ziarani, Faezeh Farzandi, Zahra Elyasi, Mehran Feizi-Dehnayebi  
+**Venue/category:** Journal of Fluorescence  
+**Date:** 2026-12-11  
+**DOI:** `10.1007/s10895-026-04988-x`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** fluorescent probe  
+
+---
+
+### 16. [Three-dimensional analysis of polymer-chain migration and passive nanoparticle enrichment in microchannels by flow-freezing stagnation fluorescence imaging](https://doi.org/10.1063/5.0366331)
+
+**Authors:** Hua Dong, Xiaobao Li, Liang Zhao  
+**Venue/category:** Physics of Fluids  
+**Date:** 2026-12-10  
+**DOI:** `10.1063/5.0366331`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
 **Matched:** fluorescence imaging  
 
 **Abstract**
 
-This Review highlights how optical strategies, fluorophore photophysics, labeling chemistry, sample preparation and image analysis advance fluorescence microscopy towards molecular resolution and Ångström-scale precision.
+Viscoelastic nanoparticle focusing depends on transverse migration, diffusion, and the transit time available for localization. We examine how reversing local apex orientation changes this response in double-spiral microchannels. For 200 nm polystyrene particles in aqueous poly(ethylene oxide) at 15 000 ppm and 1 μl min−1, inward-facing apexes yield an image-area focusing index M = 10.26, compared with 2.96 for a bare spiral and 2.31 for outward-facing apexes. The inward-facing index is 3.47 times the bare-spiral value. The opposite changes relative to the bare geometry identify apex orientation as a structural control under these conditions. In the inward-facing channel, M increases from 1.56 to 2.97 to 10.26 across 6000, 11 000, and 15 000 ppm. An illustrative drift–diffusion model separates the development length of a band from its diffusion-limited width and predicts distinct downstream responses to changes in drift and diffusion. Deoxyribonucleic acid fluorescence measurements, post-preparation depth reconstruction, and independent single-chain dissipative particle dynamics calculations examine flow history, optical sampling, and centroid redistribution in complementary systems. The orientation comparison provides an experimental constraint for models of geometry-dependent transverse transport, while the model distinguishes transport routes to the concentration-dependent localization response.
 
 ---
 
-### 10. [Mechanically Robust and Scalable Ionogels with Matrix‐Stabilized Double‐Threaded Pseudo‐Polyrotaxane Networks for Iontronic Sensing](https://doi.org/10.1002/adfm.80059)
+### 17. [Quantification of ionic losses in perovskite solar cells by experimentally determining the "ion-free" voltage](http://arxiv.org/abs/2612.16765v1)
 
-**Authors:** Zhulin Peng, Chun Liang, Han Zhang, Yao‐Yu Xiao, Zhi‐Chao Jiang, Hongbo Zeng  
-**Venue/category:** Advanced Functional Materials  
-**Date:** 2026-12-09  
-**DOI:** `10.1002/adfm.80059`  
+**Authors:** Miguel Torre Cachafeiro, Sharun P. Shaji, Huagui Lai, Fuxiang Ji, Matthias Diethelm, Wolfgang Tress  
+**Venue/category:** cond-mat.mtrl-sci  
+**Date:** 2026-12-10  
+**arXiv:** `2612.16765`  
+**Source(s):** arXiv  
+**Keyword score:** 9  
+**Matched:** mixed ionic-electronic conductor  
+
+**Abstract**
+
+Lead halide perovskites are mixed ionic-electronic conductors, and their mobile ions remain a critical concern for the development of commercial perovskite solar cells (PSCs). Ionic accumulation is often considered to play an important role when analyzing the source of power conversion efficiency (PCE) losses, either initially after fabrication or with degradation during operation, and device design modifications often target it. However, quantifying the ion-induced performance loss requires a method to approximate the PCE of the equivalent device without ions. Here it is shown how to identify the 'ion-free' voltage ($V_\mathrm{IF}$), i.e. the applied voltage at which the ion-induced change in the electrostatic potential is minimised, using transient ion current (TIC) measurements, commonly known as bias-assisted charge extraction (BACE). $V_\mathrm{IF}$ can be identified from the change in slope of the initial TIC signal as a function of preconditioning voltage, which marks the switch in polarity of the ionic accumulation, as demonstrated in drift-diffusion simulations. Equilibrating the device at $V_\mathrm{IF}$ and measuring fast before ions can respond provides an experimental route to quantify ionic PCE losses, or gains, relative to the condition at which the net ionic space charge is minimised. The analysis is used to evaluate the influence of thin interfacial layers, such as self-assembled monolayers (SAMs) and bathocuproine (BCP), on the built-in potential and $V_\mathrm{IF}$ of PSCs. These findings advance the understanding of electrostatics and ionic effects in PSCs and provide a simple method to experimentally quantify ion-induced PCE changes.
+
+---
+
+### 18. [A modular wearable platform for simultaneous biochemical, biophotonic, and bioelectronic sensing](https://doi.org/10.64898/2026.12.08.772381)
+
+**Authors:** Thilina S. Ambagahawaththa, Munia Ferdoushi, Yasser Khan  
+**Date:** 2026-12-10  
+**DOI:** `10.64898/2026.12.08.772381`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
-**Matched:** iontronic  
-
-**Abstract**
-
-ABSTRACT Flexible sensors demand soft conductors that are tough, minimally hysteretic, durably conductive, and environmentally stable; slide‐ring ionogels meet these requirements by coupling stress‐redistributing topological networks with nonvolatile ionic‐liquid (IL) media. However, achieving this property combination through simple, scalable fabrication remains challenging. Here, we report a supramolecular‐covalent interpenetrating network (SCIN) ionogel comprising a double‐threaded pseudo‐polyrotaxane (PPR) network, self‐assembled from high‐molecular‐weight poly(ethylene oxide) (PEO) and γ‐cyclodextrin (γ‐CD), and a poly(N,N‐dimethylacrylamide) (PDMAA) network in 1‐ethyl‐3‐methylimidazolium ethyl sulfate. With PPR predispersed in the water/IL medium, the IL‐compatible PDMAA network suppresses macroscopic PPR aggregation and excessive crystallization during dehydration. The resulting microheterogeneous ionogel contains segregated PPR‐rich and PDMAA‐rich domains, with long PEO chains and inclusion junctions reinforcing the PPR‐rich load‐bearing phase, thereby enhancing gel toughness. The ionogel exhibits high tensile strength (0.94 MPa), toughness (1.56 MJ m − 3 ), fracture strain (426%), and ionic conductivity (2.39 mS cm − 1 ), with 3‐fold strain‐rate‐enhanced toughness. Mechanical conditioning generates a stable low‐hysteresis state with a residual strain of 5.2%, plausibly involving local domain reorientation and reorganization of supramolecular associations. The ionogel demonstrates versatile applications in body‐motion monitoring, pressure sensing, and information encoding. This SCIN design provides a practical route for reconciling mechanical robustness with fabrication simplicity in slide‐ring ionogels.
-
----
-
-### 11. [Wearable Long‐Term Continuous Cardiac Monitoring With Oxidation‐Stable Ti 3 C 2 T x Epidermal Electrodes](https://doi.org/10.1002/aisy.70685)
-
-**Authors:** Shuchang Zhao, Lusen Gao, Wei Guang, Peilin Yu, Liubing Fan, Liangxu Xu, Bing Yang, Jun Wang, Haonan Si, Yingzhen Du, Xuan Zhao, Qingliang Liao et al.  
-**Venue/category:** Advanced Intelligent Systems  
-**Date:** 2026-12-09  
-**DOI:** `10.1002/aisy.70685`  
-**Source(s):** Crossref  
-**Keyword score:** 8  
-**Matched:** electrophysiological, flexible electrode  
-
-**Abstract**
-
-Cardiovascular diseases (CVDs) necessitate continuous, long‐term electrophysiological monitoring. However, state‐of‐the‐art flexible electrodes are often limited by the trade‐off among high conductivity, breathability, and long‐term skin‐electrode stability, preventing reliable data acquisition beyond 24 h. Here, we report an oxidation‐stable Ti 3 C 2 T x epidermal electrode enabled by atomic‐scale interfacial passivation. A conformal polydopamine (PDA) coating forms stable C─O─Ti bonds with Ti 3 C 2 T x nanosheets, creating a protective barrier that suppresses oxidative degradation while preserving ultralow interfacial impedance. The resulting electrode exhibits a breathability of 3490 g m −2 d −1 and maintains a skin‐electrode impedance of 8.85×10 4 Ω·cm 2 at 10 Hz. Integrated into a wearable patch, the device enables high‐fidelity ECG monitoring for 168 h and supports smartphone‐assisted arrhythmia detection. This work demonstrates how atomic‐scale surface regulation can reconcile conductivity, stability, and comfort in MXene bio‐interfaces for long‐term cardiac monitoring.
-
----
-
-### 12. [Triboelectric–phototronic coupled CsPbBr₃@Cs₄PbBr₆/PVDF nanocomposites for self-powered wearable UV electronic skin sensors](https://doi.org/10.1016/j.mseb.2026.120079)
-
-**Authors:** Kavya Rajanna, Yashaswini Veeranapura Lokesh, Beejaganahalli Sangameshwar Madhukar, Rumana Farheen Sagade Muktar Ahamed, Bhagyashree Mahesha Sachith, Adithya Meti, Sangamesha Madanahalli Ankanathappa, Krishnaveni Sannathammegowda, Malgorzata Norek, Agnieszka Pieniazek, Kumara Swamy Ningappa  
-**Venue/category:** Materials Science and Engineering: B  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.mseb.2026.120079`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** electronic skin  
-
----
-
-### 13. [Piezoelectric precision oncology: A nano-biointerface paradigm from diagnosis to postoperative care](https://doi.org/10.1016/j.isci.2026.118393)
-
-**Authors:** Lisha Hua, Fei Jin, Tong Li, Qi Wei Shi, Michael G. Irwin, Steven Wang  
-**Venue/category:** iScience  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.isci.2026.118393`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** biointerface  
-
----
-
-### 14. [Natural melanin–hyaluronic acid biointerface reconstruction reprograms catalysis in magnetite nanozymes while preserving strong T2 MRI contrast](https://doi.org/10.1016/j.ultsonch.2026.108191)
-
-**Authors:** Wesam Abdullah, Nik Noor Ashikin Nik Ab Razak, Farah Salem, Mansour A. Alanazi, Mohammed Ali Dheyab  
-**Venue/category:** Ultrasonics Sonochemistry  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.ultsonch.2026.108191`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** biointerface  
-
----
-
-### 15. [Rapid Orthogonal Dithiolane Photochemistry Enables In Situ Tough and Adaptive Hydrogel Bioadhesion](https://doi.org/10.1021/acs.biomac.6c02518)
-
-**Authors:** Yuchan Huang, Zhe Lu, Mingjie Hu, Shuyan Bai, Yifan Mou, Yaolong Zhi, You Yu  
-**Venue/category:** Biomacromolecules  
-**Date:** 2026-12-09  
-**DOI:** `10.1021/acs.biomac.6c02518`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
 **Matched:** bioelectronic  
 
 **Abstract**
 
-Abstract Lipoic acid-based adhesives offer intrinsic substrate adhesion and dynamic disulfide chemistry, yet their application as hydrogel adhesives remains limited by the lack of rapid, robust in situ fabrication strategies under mild aqueous conditions. Here we report an orthogonal dithiolane photochemistry strategy for fabricating lipoic acid-based hydrogel adhesives within ∼100 s. A photolabile lipoic acid-derived monomer and an orthogonal photochemical system enable synchronized dithiolane radical ring-opening polymerization and covalent−electrostatic multinetwork formation. The resulting hydrogels combine exceptional toughness with strong, tunable adhesion across diverse substrates, outperforming conventional lipoic acid-blending systems. Their spatiotemporally controlled photochemistry enables additive manufacturing of architecturally programmable adhesive structures. Integration into soft electronic devices further demonstrates their potential for responsive sensing and remote control. This strategy provides a versatile route to dynamic hydrogel adhesives and bioelectronic manufacturing.
+Multimodal sensing is necessary for wearable health research, but designing dedicated electronics, hardware and software for each study repeatedly consumes researchers' resources. One modular platform solves this problem. Here we report Mentaid v2, a wearable platform that combines biochemical, biophotonic and bioelectronic sensing for health applications. Its 40 mm by 40 mm battery-powered backplane integrates electrochemical, electrodermal and capacitive front ends with an iontophoresis driver, and two headers accept sensor cards, including optical sensors. The firmware publishes a JSON schema from which a mobile application builds dashboards without recompilation. All functions ran together on about 55 mW, and impedance magnitude agreed with an LCR meter to a median of 2.1%. Voltammetry tracked dopamine from 1 nM to 100μM, and skin resistance and pulse rate from one participant followed a commercial device. Such a shared platform lets researchers put their resources into new sensors and studies instead of instrumentation.
+
+---
+
+### 19. [Multifunctional Redox‐Active Coating With Embedded Diselenide Micelles for Bioprosthetic Valve Biointerface: Interfacial Antifouling, Redox‑Regulation, and Endothelialization](https://doi.org/10.1002/adhm.72106)
+
+**Authors:** Xueyu Huang, Lepeng Chen, Yanchang Feng, Daisong Jiang, Cheng Zheng, Yunbing Wang  
+**Venue/category:** Advanced Healthcare Materials  
+**Date:** 2026-12-10  
+**DOI:** `10.1002/adhm.72106`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** biointerface  
+
+**Abstract**
+
+ABSTRACT With the escalating global aging population and rapid advancement of transcatheter valve replacement, clinical implantation of bioprosthetic heart valves (BHVs) has surged dramatically. However, postimplantation BHVs still face challenges like acute thrombosis, immune‐inflammatory cascades, oxidative stress, and calcification, driving premature failure and impairing long‐term in vivo functionality. In this study, we engineered an inflammation‐responsive glycoprotein‐mimetic coating on BHVs inspired by the vascular endothelium, integrating two core components: a sodium alginate/silk fibroin composite mimicking the glycoprotein‐rich extracellular matrix, and diselenide micelles encapsulating mangiferin (MF@MIC). The alginate/silk fibroin composite matrix formed an endothelium‐mimetic barrier, blocking nonspecific blood component adhesion and calcium deposition, while acting as a biocompatible scaffold to accelerate endothelialization. Notably, MF@MIC endowed BHVs with antioxidant performance and reactive oxygen species‐responsive drug release capability, thereby enabling on‐demand mangiferin delivery and catalytic nitric oxide generation. The integration of this glycoprotein‐mimetic coating loaded with diselenide micelles serves two key functions: it maintains an antithrombotic surface and redox homeostasis at the BHV implantation site, while also promoting endothelialization via NO‐mediated regulation of TOR signaling pathway and Wnt signaling pathway. This synergistic design concurrently enhances BHVs’ antithrombotic capacity, oxidative stress resistance, and endothelialization potential, offering a promising strategy to extend the service lifespan of BHVs.
 
 ---
