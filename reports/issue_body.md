@@ -1,120 +1,204 @@
 # Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-16
 
-- **New candidate records across sources:** 147
-- **Papers passing keyword filter:** 8
+- **New candidate records across sources:** 90
+- **Papers passing keyword filter:** 14
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Material Developments and Device Architectures of Stretchable Conductive Pathways in Soft Implantable Bioelectronics](https://doi.org/10.1002/admt.71559)
+### 1. [An Implantable Hydrovoltaic Electricity Generator via Micro‐Defined Conductive Polymer Hydrogels](https://doi.org/10.1002/advs.79298)
 
-**Authors:** Yanyan Li, Wanyue Luo, Yan‐qing Lu, Desheng Kong  
-**Venue/category:** Advanced Materials Technologies  
-**Date:** 2026-12-15  
-**DOI:** `10.1002/admt.71559`  
+**Authors:** Sangmin Song, Yejin Lee, Hyeok Kim, Daeyeon Won, Sung‐Geun Choi, Seunghwan Lee, Taeghwan Hyeon, Ju Ho Jeong, Woo‐Sup Sim, Hyemin Lee, Seongmin Jeong, Huijae Park et al.  
+**Venue/category:** Advanced Science  
+**Date:** 2026-12-16  
+**DOI:** `10.1002/advs.79298`  
 **Source(s):** Crossref  
-**Keyword score:** 45  
-**Matched:** bioelectronics, bioelectronic, implantable bioelectronics, biointerface, electrophysiological, conducting polymer  
+**Keyword score:** 32  
+**Matched:** bioelectronics, bioelectronic, implantable bioelectronics, conductive polymer, pedot:pss  
 
 **Abstract**
 
-ABSTRACT Implantable bioelectronics depend on conductive pathways that maintain robust electrical continuity and intimate tissue coupling in wet, dynamically deforming environments. However, the encapsulated interconnects and locally exposed electrodes impose distinct, often conflicting demands on conductivity, stretchability, chemical stability, electrochemical performance, and biocompatibility. This review reframes stretchable conductors not merely as isolated materials, but as integrated, device‐scale pathways spanning functionally disparate regions. The respective roles of routing interconnects, exposed electrode terminals, and functional biointerface coatings are clarified. Metallic thin films, conductive nanocomposites, conducting polymers and hydrogels, and liquid metals are systematically compared with respect to high‐resolution patterning, electromechanical response, long‐term stability in physiological fluids, and heterogeneous integration capability. Representative applications in electrophysiological recording, biochemical sensing, and electrical stimulation illustrate how conductor requirements dictate device geometry and adapt to anatomical motion. Since no single material can simultaneously optimize all metrics, developing reliable implants hinges on the simultaneous design of conductor materials, encapsulation configurations, exposed terminal junctions, fabrication paradigms, and surgical deployment formats. Finally, key determinants of functional lifetime are identified, including electrode‐window boundaries, dissimilar‐material junctions, wet aging, cyclic mechanical deformation, and soft‐to‐rigid contacts, underscoring the critical need for application‐specific benchmarking of the complete electrical pathway.
+ABSTRACT Hydrovoltaic electricity generation offers a simple, sustainable, and inherently safe route for powering environmental and bioelectronic systems by converting water–solid interfacial interactions into electricity. However, integrating hydrovoltaic materials into minimally invasive implantable bioelectronics requires soft active layers that reliably adhere to substrates in wet environments, while retaining accessible sites for cation adsorption. Here, we show that soft implantable hydrovoltaic devices can be realized by laser microfabrication of conductive polymer hydrogels. The laser process vertically reorganizes the phase of poly(3,4‐ethylenedioxythiophene):poly(styrene sulfonate) (PEDOT:PSS), overcoming the trade‐off between water stability and cation adsorption. The resulting devices achieve a maximum power density of 0.62 µW cm −2 in phosphate‐buffered saline (PBS) and maintain stable output under dynamic mechanical and chemical conditions through micropatterned auxetic architectures. We further demonstrate that the device can stably produce electricity sufficient for neuromodulation for 7 days. These findings establish laser‐microfabricated soft hydrovoltaic devices as practical alternative power units for implantable bioelectronics with robust operation in physiological environments.
 
 ---
 
-### 2. [PEG-maleimide functionalized MWCNT electrochemical aptasensor for sensitive detection of apramycin in wastewater](https://doi.org/10.1016/j.biosx.2026.100862)
+### 2. [A bioorthogonally ratiometric NIR fluorescence probe for in vivo mitochondrial membrane potential imaging](https://doi.org/10.1016/j.cclet.2026.112764)
 
-**Authors:** Wafaa Al Borhani, Amina Rhouati, Ahlem Teniou, Dana Cialla-May, Jürgen Popp, Mohammed Zourob  
-**Venue/category:** Biosensors and Bioelectronics: X  
+**Authors:** Xianghan Zhang, Zehua Li, Yutian Cao, Zimeng Ma, Yuan Qin, Haixing Zhu, Wenjun Pu, Xu Wang, Yuqiong Xia, Zhongliang Wang  
+**Venue/category:** Chinese Chemical Letters  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.biosx.2026.100862`  
+**DOI:** `10.1016/j.cclet.2026.112764`  
 **Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
+**Keyword score:** 30  
+**Matched:** fluorescence probe, nir fluorescence, membrane potential imaging  
 
 ---
 
-### 3. [Hybrid microfluidic biofuel cell via enzymatic-nonenzymatic glucose oxidation and oxygen reduction with a Co-decorated N-doped hollow carbon nanocatalyst](https://doi.org/10.1016/j.bios.2026.119517)
+### 3. [A 10-pl autonomous CMOS mote for intracellular bioelectronics](https://doi.org/10.1126/sciadv.adw1292)
 
-**Authors:** Tahera Lasker, Kyubin Shim, Md Mobarok Karim, Deog-Su Park, Yoon-Bo Shim  
+**Authors:** Girish Ramakrishnan, Filipe Cardoso, William Stoy, Victoria Andino-Pavlovsky, Joaquim Goes, Kenneth Shepard  
+**Venue/category:** Science Advances  
+**Date:** 2026-12-16  
+**DOI:** `10.1126/sciadv.adw1292`  
+**Source(s):** Crossref  
+**Keyword score:** 27  
+**Matched:** bioelectronics, bioelectronic, bioelectronic interface  
+
+**Abstract**
+
+Integrating autonomous electronics within single cells has remained beyond the reach of modern bioelectronics. Miniaturization at this scale could transform our ability to study and actuate biological processes at the cellular level, complementing existing molecular and fluorescent approaches. As these devices approach the sub–100-micrometer length scale, volumetric constraints demand fundamentally new approaches to power delivery and telemetry. Here, we report an optically powered 10-picoliter complementary metal oxide semiconductor (CMOS) mote that operates with a power density of 1 picowatt per picoliter, comparable to the metabolic rate of cellular systems. These fully CMOS motes can be manufactured at scale yielding 1000 motes from a 4–square- millimeter silicon die. Multiple motes can be simultaneously powered and interrogated within a single optical field of view using epifluorescence microscopy. We demonstrate intracellular implantation of these motes within the giant single-celled mixotrophic dinoflagellate Noctiluca scintillans with negligible cytoplasmic displacement, pushing the boundaries of active CMOS bioelectronics to the intracellular domain and establishing a next generation of truly cell-scale bioelectronic interfaces.
+
+---
+
+### 4. [A turn-on fluorescent probe with a large Stokes shift for hydrogen sulfide detection and bioimaging](https://doi.org/10.1039/d6ay02492k)
+
+**Authors:** Jianmin Wang, Fuqiang Wang, Jinhui Yang  
+**Venue/category:** Analytical Methods  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6ay02492k`  
+**Source(s):** Crossref  
+**Keyword score:** 21  
+**Matched:** bioimaging, fluorescent probe  
+
+**Abstract**
+
+The fluorescence response of BT-DNBS toward H 2 S.
+
+---
+
+### 5. [Charged Organic Fluorophores for Nuclear Bioimaging: Successes, Challenges, and Future Directions](https://doi.org/10.1021/cbmi.6c00243)
+
+**Authors:** Shouvik Bhuin, Avanigadda Madhu Niharika, Manab Chakravarty  
+**Venue/category:** Chemical & Biomedical Imaging  
+**Date:** 2026-12-16  
+**DOI:** `10.1021/cbmi.6c00243`  
+**Source(s):** Crossref  
+**Keyword score:** 21  
+**Matched:** bioimaging, organic fluorophore  
+
+---
+
+### 6. [Engineered PaMscS nanopores for multiplexed glycopeptide antibiotic recognition](https://doi.org/10.1016/j.bios.2026.119501)
+
+**Authors:** Fengyi Pang, Zhuoqun Su, Jianing Chen, Yue Yang, Yuqing Li, Di Wu, Yongning Wu, Guoliang Li  
 **Venue/category:** Biosensors and Bioelectronics  
 **Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119517`  
+**DOI:** `10.1016/j.bios.2026.119501`  
 **Source(s):** Crossref  
 **Keyword score:** 16  
 **Matched:** bioelectronics, bioelectronic, biosensor  
 
 ---
 
-### 4. [Indocyanine Green Fluorescence Guidance in Minimally Invasive Abdominal Surgery: A Systematic Review of Randomized Controlled Trials](https://doi.org/10.3390/medicina62122514)
+### 7. [Contactless dielectrophoresis-assisted deterministic lateral displacement for label-free tumor cell enrichment and on-chip drug-response analysis](https://doi.org/10.1016/j.bios.2026.119518)
 
-**Authors:** Razvan Alexandru Ciocan, Bogdan Stancu, Florin Vasile Mihaileanu, Stefan Chiorescu, Ioana Mihaela Constantinescu, Stefan Ursu, Caius Mihai Breazu, Florin Marchis, Andra Ciocan, Horatiu Coman, Andreea Niculescu, Claudia Diana Gherman  
-**Venue/category:** Medicina  
-**Date:** 2026-12-15  
-**DOI:** `10.3390/medicina62122514`  
+**Authors:** Xuefeng Xu, Lingyue Xue, Guangyang Li, Houbin Sun, Chenyang Yu, Jianhui Wu, Jiaqi Lu, Lufeng Che, Shurong Dong, Jikui Luo, Zhen Cao  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119518`  
 **Source(s):** Crossref  
-**Keyword score:** 13  
-**Matched:** fluorescence imaging, near-infrared fluorescence  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 8. [Engineering a triple-network conductive hydrogel through synergistic integration of PAM/PAA and PEDOT:PSS/MXene networks for high-performance flexible sensing](https://doi.org/10.1007/s10853-026-14310-6)
+
+**Authors:** Zihan Deng, Qilin Guo, Pingping Wu, Yifan Wang, Yue Guo, Xue Li, Kangkang Wang  
+**Venue/category:** Journal of Materials Science  
+**Date:** 2026-12-16  
+**DOI:** `10.1007/s10853-026-14310-6`  
+**Source(s):** Crossref  
+**Keyword score:** 14  
+**Matched:** pedot:pss, conductive hydrogel  
+
+---
+
+### 9. [Protein nanocages: Programmable biomaterial platforms for therapeutics, bioimaging, and diagnostics](https://doi.org/10.1016/j.actbio.2026.11.007)
+
+**Authors:** Jiwoo Shin, Sanghoon Jung, Ae Sol Lee, Chang Sup Kim  
+**Venue/category:** Acta Biomaterialia  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.actbio.2026.11.007`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** bioimaging  
+
+---
+
+### 10. [Scalable Fabrication of Dual-Crosslinked Collagen Sensing Fibers for Wireless Wearable Body Temperature Monitoring](https://doi.org/10.1021/acsaelm.6c02017)
+
+**Authors:** Peng Zhang, Huangwei Jiang, Yazhen Cheng, Chengcheng Si, Yue Luo, Sirui Yuan, Tong Feng, Ming Teng, Xiaomin Luo, Jianyan Feng  
+**Venue/category:** ACS Applied Electronic Materials  
+**Date:** 2026-12-16  
+**DOI:** `10.1021/acsaelm.6c02017`  
+**Source(s):** Crossref  
+**Keyword score:** 10  
+**Matched:** pedot:pss, e-skin  
 
 **Abstract**
 
-Background and Objectives: Near-infrared fluorescence imaging with indocyanine green (ICG) is built into most laparoscopic and robotic platforms, and its adoption has run ahead of the evidence. This systematic review summarizes the randomized evidence for ICG fluorescence guidance in minimally invasive abdominal surgery. Materials and Methods: The review follows PRISMA 2020. PubMed, the Cochrane Central Register of Controlled Trials (which includes Embase and trial-registry records) and Scopus were searched from 2010 to 24 November 2026, and Web of Science on 1 December 2026, for randomized trials of ICG fluorescence guidance in laparoscopic or robotic digestive, hepatobiliary and gynecological surgery. Only trials read in full text were included, and all were assessed with RoB 2. Anastomotic leak and lymph node yield were pooled in random-effects meta-analyses; other outcomes were synthesized narratively. Certainty was rated with GRADE. Results: Of 1104 records, 45 trials (48 reports) were included; four further trials whose full text could not be obtained await classification. In eight trials of colorectal perfusion assessment (4310 patients), ICG reduced anastomotic leak as defined by each trial (risk ratio 0.71, 95% CI 0.58–0.86; I2 = 0%; absolute reduction 3.1 percentage points; moderate certainty). The estimate was similar for leak requiring intervention (grade B–C; five trials, 0.68, 0.53–0.87; low certainty), in the seven trials conducted entirely by a minimally invasive approach (0.69, 0.56–0.85) and with all randomized patients as denominators (0.70, 0.58–0.85). The data come mainly from rectal and left-sided resections; a different effect by side of resection was not demonstrated statistically, and evidence after right colectomy is insufficient. In 22 biliary trials, fluorescence improved or accelerated identification of biliary anatomy in elective cholecystectomy (moderate certainty) whereas two small trials in acute cholecystitis did not demonstrate a benefit and could not exclude one; no trial was powered for bile duct injury. In five gastric cancer trials (1556 patients), ICG tracing increased lymph node yield by 8.8 nodes (95% CI 7.4–10.3; moderate certainty); a survival benefit was reported by one single-centre trial (low certainty). ICG detected more sentinel nodes than blue dye in two gynecological trials. No eligible trial addressed hernia, bariatric or pancreatic surgery. None of the 45 trials was at low risk of bias: 33 raised some concerns and 12 were at high risk. Conclusions: Randomized evidence of moderate certainty supports ICG perfusion assessment for rectal and left-sided anastomoses, although the absolute benefit is modest and unproven for leaks requiring reoperation. Elsewhere the benefit rests on surrogate endpoints or awaits confirmation. Standardized dosing, quantified interpretation and blinded outcome assessment are the main unmet needs.
+Abstract Continuous, noninvasive body temperature monitoring is essential for dynamic physiological tracking and early fever warning. However, conventional rigid thermistors suffer from mechanical mismatch and poor breathability, while existing flexible polymer- and carbon-based sensors face inherent trade-offs among biocompatibility, mechanical robustness, moisture resistance, and motion-induced signal interference. To address these challenges, we fabricated a dual-crosslinked collagen-core/reduced graphene oxide (rGO)/poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate) (PEDOT:PSS) coaxial sensing fiber (CrP) via scalable wet-spinning and sequential dip-coating. Glutaraldehyde/Ca2+ dual-crosslinking preserves the native triple-helical conformation of porcine-skin collagen while imparting continuous spinnability (&gt;10 m), tensile strength (∼27 MPa), and low moisture regain (∼1.2%). Subsequent conformal assembly of rGO and PEDOT:PSS outer layers elevates the ultimate tensile strength to ∼53 MPa and electrical conductivity to ∼35 S/m. Driven by thermally activated polaron hopping and chain-segment relaxation, the CrP sensor achieves a negative temperature coefficient sensitivity of ∼−1.2%/°C, a resolution of 0.1 °C across 30.0−50.0 °C, fast response/recovery times (16.2/11.3 s), and stable cycling/aging performance over 7 days. Moreover, it retains stable thermal sensitivity under bending (0−140°), static pressure (0−5 kPa), and 300 bending cycles. Integrated with a custom Bluetooth signal-conditioning PCB, the wireless smart textile tracks real-time human body temperature during exercise in close agreement with infrared thermography, offering a promising bio-based fiber platform for wearable healthcare electronics.
 
 ---
 
-### 5. [High quantum yield N,S Co-doped green carbon dots enable highly selective Ag monitoring in environmental waters with integrated bioimaging and anti-counterfeiting capabilities](https://doi.org/10.1016/j.diamond.2026.114534)
+### 11. [Closed-loop, tooth-to-implant biointerface engineering: Dental pulp stem cells at titanium surfaces for cell-enabled osseointegration](https://doi.org/10.1016/j.actbio.2026.11.046)
 
-**Authors:** Zhanxiang Zhang, Jiahe Liu, Jing Guo, Ruotong Wang, Xiaoyan Wu, Chunchao Wu, Han Zuo, Xudong Yang  
-**Venue/category:** Diamond and Related Materials  
-**Date:** 2027-02-01  
-**DOI:** `10.1016/j.diamond.2026.114534`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** bioimaging  
-
----
-
-### 6. [Wavelength- and oxygen-dependent photoconversion of red-emitting carbon dots into green- and blue-fluorescent species: Implications for bioimaging phototoxicity](https://doi.org/10.1016/j.mtchem.2026.104247)
-
-**Authors:** Juan Fernando López, Aldair Vergel Rangel, Diego Uribe, Esneyder Arias, Gloria Cristina Valencia, Lucas Blandón-Naranjo, Adriana Ipiña, Juliana Palacio, D. Fabio Mercado  
-**Venue/category:** Materials Today Chemistry  
+**Authors:** Kento Kaminogo, Makoto Hirota, Keiji Komatsu, Natsumi Saito, Daijiro Kubo, Takahiro Ogawa  
+**Venue/category:** Acta Biomaterialia  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.mtchem.2026.104247`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** bioimaging  
-
----
-
-### 7. [Near-Infrared Emitting Iron Nanoclusters for Fluorescence Sensing and Magnetic Resonance Imaging](https://doi.org/10.1021/acsanm.6c04389)
-
-**Authors:** Zi-Tong Zhang, Yu-Ting Yang, Lu Wang, Xiao-Xuan Li, Wen-Ke Hu, Xin-Yu Quan, Fei Zhang  
-**Venue/category:** ACS Applied Nano Materials  
-**Date:** 2026-12-15  
-**DOI:** `10.1021/acsanm.6c04389`  
+**DOI:** `10.1016/j.actbio.2026.11.046`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** near-infrared fluorescence  
-
-**Abstract**
-
-Abstract Herein, magnetic glutathione-stabilized iron fluorescence nanoclusters (GSH-Fe NCs) were facilely synthesized from inorganic iron sources at room temperature. UV−vis and XPS reveal their formation involves Fe2+ reduction and in situ surface oxidation, conferring unique electronic structures. Compared with the traditional fluorescent metal nanoclusters prepared from post-hydrogen metals, the as-developed GSH-Fe NCs have excellent near-infrared fluorescence emission (λem = 702 nm) and paramagnetic properties simultaneously. Time-resolved fluorescence decay shows that surface absorption modulates the microenvironment of emissive centers. Dominant radiative enhancement triggers a selective turn-on response, which cannot be explained by conventional defect passivation. The GSH-Fe NCs serve as a sensitive sensor for trace detection with an LOD of 16 nM and a linear range of 0.45−35 μM. It is validated in natural water and vegetable samples with recoveries of 91.3−112.6%. The NCs are also explored for T1-weighted MRI relaxometry, showing promise for multifunctional sensing.
+**Matched:** biointerface  
 
 ---
 
-### 8. [Boosting Organic Fluorescence Scintillation by Halogen‐Bond‐Enabled Heavy‐Atom Effect Locking](https://doi.org/10.1002/anie-26-23229)
+### 12. [Low-Intensity Pulsed Ultrasound Synergizes with Hollow BaTiO 3 Piezoelectric Hydrogel to Amplify Bone Regeneration via an Electroactive Microenvironment](https://doi.org/10.34133/bmr.0441)
 
-**Authors:** Ze Yu, Haoran Li, Xinyao Liu, Xin Yang, Jiayi Li, Lulu Zhang, Yilong Lei, Zhengong Meng, Zhongfu An, Huili Ma  
-**Venue/category:** Angewandte Chemie International Edition  
-**Date:** 2026-12-15  
-**DOI:** `10.1002/anie-26-23229`  
+**Authors:** Zechuan Xu, Hongjie Huang, Gaojing Gong, Yang Jiang, Qiang Zhou  
+**Venue/category:** Biomaterials Research  
+**Date:** 2026-12-16  
+**DOI:** `10.34133/bmr.0441`  
 **Source(s):** Crossref  
-**Keyword score:** 6  
-**Matched:** organic fluorophore  
+**Keyword score:** 7  
+**Matched:** calcium imaging  
 
 **Abstract**
 
-ABSTRACT Boosting the scintillation of organic fluorophores often requires incorporating high‐ Z elements to improve x‐ray attenuation, yet these heavy atoms can also induce fluorescence quenching, yielding a trade‐off between radiation absorption and fluorescence emission. In this study, we present a noncovalent heavy‐atom effect (HAE) locking strategy that spatially confines iodine atoms through halogen bonding, thereby decoupling x‐ray absorption from excited‐state dynamics. Inspired by this concept and high‐throughput excited‐state screening, hot‐exciton fluorophores bearing pyridine units were assembled with iodine‐rich 1,4‐diiodotetrafluorobenzene (DIFB) to construct halogen‐bonded organic cocrystals. The directional C─I···N halogen bonds immobilize iodine atoms away from emissive π‐frameworks, suppressing iodine‐induced fluorescence quenching while preserving iodine‐enhanced X‐ray attenuation. Consequently, the DBA‐DIFB cocrystal exhibits nanosecond‐scale radioluminescence (RL) with a ∼62‐fold enhancement in intensity compared with pristine DBA crystals, enabling a twice increase of spatial resolution from 13 to 24 lp mm −1 and a huge reduction of detection limit from 3036.7 to 50.3 nGy s −1 . This work establishes noncovalent manipulation of HAE as a general strategy for designing fast organic scintillators.
+To address the clinical challenge of critical-sized bone defects, an injectable and biocompatible piezoelectric hydrogel was developed by incorporating hollow-structured barium titanate (hBT) nanoparticles into a gelatin methacryloyl (GelMA) matrix. The hollow architecture of the hBT nanoparticles, with a shell thickness of approximately 15 nm, enhanced the piezoelectric response, producing an open-circuit voltage 3.7-fold higher than that of the solid t-BT counterpart under matched periodic mechanical compression. In vitro, the combination of GelMA + hBT and low-intensity pulsed ultrasound (LIPUS) promoted MC3T3-E1 preosteoblast proliferation and osteogenic differentiation. Mechanistically, transcriptomic analysis revealed alterations in voltage-gated calcium-channel-associated genes, including the up-regulation of CACNA1A and CACNA1G. Consistently, Western blotting demonstrated increased protein abundance of Ca V 2.1 and Ca V 3.1 in the GelMA + hBT/US group, together with increased Ca V 1.2 expression. Calcium imaging further showed an enhanced intracellular Ca 2+ response following ultrasound stimulation, whereas verapamil treatment attenuated the Ca 2+ response and RUNX2 expression. Collectively, these findings support the involvement of voltage-gated calcium-channel-associated signaling in the osteogenic response induced by ultrasound-triggered piezoelectric stimulation, rather than selective activation of a single calcium-channel subtype. In vivo, the GelMA + hBT/US group showed increased bone volume fraction (BV/TV) and enhanced defect filling at 8 weeks while maintaining a favorable systemic safety profile. Collectively, these findings support LIPUS-responsive GelMA + hBT as a promising minimally invasive platform for bone regeneration.
+
+---
+
+### 13. [Electroacupuncture Coupled with Conductive Hydrogel Promotes Angiogenesis by Activating Piezo1 for Traumatic Brain Injury Treatment](https://doi.org/10.1021/acsomega.6c10029)
+
+**Authors:** Jinqiu Shan, Wenrui Chi, Dazhong Sun, Ye Zhou, Yunqing Gu, Cong Li, Yanfei Zhuang, Xiangfeng Chi  
+**Venue/category:** ACS Omega  
+**Date:** 2026-12-16  
+**DOI:** `10.1021/acsomega.6c10029`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** conductive hydrogel  
+
+**Abstract**
+
+Abstract Traumatic brain injury (TBI) persists as a predominant global cause of mortality and enduring disability. Therapeutic interventions targeting the intricate pathological cascades responsible for secondary injury remain scarce. Angiogenesis and integrity of the blood-brain barrier (BBB) are critical factors in neurological recovery following TBI, yet existing treatments fail to effectively promote vascular regeneration. Here, we developed a therapeutic strategy by coupled electroacupuncture with a conductive Gel hydrogel (Gel/EA) to enhance the TBI treatment efficacy. The Gel possessed excellent electrical conductivity, biocompatibility, and sustained drug release properties. Our findings demonstrated that the Gel/EA significantly promoted angiogenesis in H2O2-stimulated HUVECs by facilitating cell proliferation, migration, and tube formation. Mechanistically, we identified that Piezo1 was a key upstream sensory receptor that senses localized mechanical cues induced by electrical stimulation generated by Gel/EA, thereby regulating the Hippo/YAP signaling pathway. Functional assays confirmed that activation of Piezo1 inhibited LATS1 phosphorylation, promoted YAP nuclear translocation, and enhanced the transcriptional activity of VEGFR2. Moreover, the coculture system revealed that neural electrical activity can promote BBB recovery in bEnd.3 cells via the same Piezo1/Hippo/YAP-mediated angiogenic signaling pathway. In the mouse TBI model, administration of Gel/EA led to marked improvements in neurological function, reduced lesion size, increased local cerebral blood flow, and promoted vascular regeneration. Collectively, this study establishes a novel framework that merges traditional Chinese acupuncture techniques with advanced biomaterials to achieve precision neuromodulation and vascular repair, offering a promising translatable approach for TBI.
+
+---
+
+### 14. [Amphiphilic Structural Color Hydrogel Adhesive for Electronic Skin Perception](https://doi.org/10.1021/acsami.6c20063)
+
+**Authors:** Wenjun Ye, Yucheng Cao, Qingyu Zhao, Yutian Yang, Shichen Zhu, Fanfan Fu  
+**Venue/category:** ACS Applied Materials & Interfaces  
+**Date:** 2026-12-16  
+**DOI:** `10.1021/acsami.6c20063`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** electronic skin  
+
+**Abstract**
+
+Abstract Amphiphilic hydrogels are important scaffolds for constructing a biomimetic electronic hydrogel skin due to their ability to adaptively adhere to different interfaces and maintain close contact with them. However, developing a multifunctional amphiphilic hydrogel skin with a structural color for sensing both optical and electrical signals, and achieving multisignal integration and decoupled outputs, remains challenging due to the incompatibility between ordered colloidal lattices and compositionally complex hydrogel networks. Here, we present an amphiphilic structural color hydrogel-based electronic skin (ASC-hydrogel skin) that can sense both touch pressure and relative humidity. We employed a coassembly strategy to construct nonclose-packed colloidal crystal arrays (CCAs) from a pregel solution containing silica (SiO2) colloidal particles, amphiphilic polymer monomers (acrylamide and methoxyethyl acrylate), and functional nanofillers (MXene nanosheets, acrylate-adenine, and acrylate-thymine). As the regularity of the molecular structure and uniform charge of each component have a little effect on the structure of CCAs, the CCAs formed in this way can exhibit stable structural color with characteristic reflection peaks. Consequently, the ASC-hydrogel skin formed by the CCAs pregel solution exhibited amphiphilic interface adhesion, robust mechanical strength, and optical and electrical sensory abilities. The combination of optical and electrical sensing allows the ASC-hydrogel skin to simultaneously detect touch pressure and direction, as well as relative humidity with high sensitivity. These results highlight the importance of the ASC-hydrogel skin as a multifunctional sensing platform, particularly in relation to wet/dry biological tissue interfaces.
 
 ---
