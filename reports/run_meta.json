@@ -1,25 +1,25 @@
 {
-  "run_day": "2026-12-18",
-  "report_path": "reports/2026-12-18.md",
-  "csv_path": "reports/2026-12-18.csv",
-  "new_candidate_count": 115,
-  "fetched_count": 380,
+  "run_day": "2026-12-19",
+  "report_path": "reports/2026-12-19.md",
+  "csv_path": "reports/2026-12-19.csv",
+  "new_candidate_count": 93,
+  "fetched_count": 271,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 20,
+    "Semantic Scholar": 8,
     "Crossref": 27,
     "arXiv": 27
   },
   "source_record_counts": {
-    "Semantic Scholar": 16,
-    "Crossref": 364,
+    "Semantic Scholar": 7,
+    "Crossref": 264,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'near infrared fluorescence imaging' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=near+infrared+fluorescence+imaging&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
+    "Semantic Scholar": "Semantic Scholar query 'organic electrochemical transistor' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=organic+electrochemical+transistor&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
   },
   "health_degraded": true,
-  "kept_count": 13,
+  "kept_count": 5,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
