@@ -1,180 +1,248 @@
-# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-21
+# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-22
 
-- **New candidate records across sources:** 272
-- **Papers passing keyword filter:** 12
+- **New candidate records across sources:** 173
+- **Papers passing keyword filter:** 17
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [M2-Type Macrophage-Targeted Rare Earth Nanoplatform for NIR-II Fluorescence Imaging and CT Imaging of Lung Metastatic Lesions](https://doi.org/10.1039/d6tb02476a)
+### 1. [Artificial Intelligence in Wearable Bioelectronics for Smart Healthcare](https://doi.org/10.4018/979-8-2600-6011-7.ch002)
 
-**Authors:** Hongxia Yue, Kehong Lv, Xinyu Fu, Shengzhe Chen, Meng Li, Chunyan Li, Jing Feng, Hongjie Zhang  
-**Venue/category:** Journal of Materials Chemistry B  
+**Authors:** Shikha Arora, Rajesh Verma, Prateek Srivastava  
+**Venue/category:** Advances in Computational Intelligence and Robotics  
+**Date:** 2027-01-08  
+**DOI:** `10.4018/979-8-2600-6011-7.ch002`  
+**Source(s):** Crossref  
+**Keyword score:** 32  
+**Matched:** bioelectronics, bioelectronic, wearable bioelectronics, biosensor  
+
+**Abstract**
+
+Wearable bioelectronics is an emerging interdisciplinary research area that is changing the face of modern health care. This field integrates flexible electronics, biosensors, and continuously monitored physiological parameters. Devices such as smart watches, skin-worn patches, textile-integrated sensors, and implantable micro-systems are able to collect real-time data on vital signs, biochemical indicators, movements, and environmental interactions. The integration of multiple types of multi-modal signals along with artificial intelligence creates clinically relevant insights. AI algorithms can recognize patterns in large volumes of noisy data, predict possible adverse events, and suggest personalized interventions. As such, AI algorithms are contributing to a transition from episodic and clinic-focused smart health care to patient-centric, proactive, “always-on” smart health care. ML and DL algorithms can extract key features from complex biological signals.
+
+---
+
+### 2. [Elastic Cloud Architectures for Scalable IoMT and Wearable Bioelectronics Data Integration in Smart Healthcare](https://doi.org/10.4018/979-8-2600-6011-7.ch006)
+
+**Authors:** Pratibimb Gupta  
+**Venue/category:** Advances in Computational Intelligence and Robotics  
+**Date:** 2027-01-08  
+**DOI:** `10.4018/979-8-2600-6011-7.ch006`  
+**Source(s):** Crossref  
+**Keyword score:** 29  
+**Matched:** bioelectronics, bioelectronic, wearable bioelectronics  
+
+**Abstract**
+
+Internet of Medical Things (IoMT) and wearable bioelectronics gadgets are finding more applications in continuous physiological and behavioural monitoring of smart healthcare settings. Three AWS-native cloud-ingestion architectures of AWS IoT Core, AWS Kinesis Data Streams plus AWS Lambda, and AWS SQS plus AWS Lambda are tested in this chapter in a distributed Locust-based workload-emulation system. The testbed simulates high numbers of smart-home and wearable-IoMT devices and uses behaviourally realistic traffic patterns based on the FraViVo elderly-care dataset. The architectures are contrasted in the following areas: end-to-end latency, reliability in message delivery, built-in security, and cost of infrastructure. Batched SQS using Lambda gave the lowest estimated cost of infrastructure and asynchronous ingestion reliability, albeit at a higher latency. The results offer insightful implications for the process of choosing scaled cloud architectures of wearable bioelectronics and IoMT-enabled smart healthcare systems.
+
+---
+
+### 3. [Amine modified donor-acceptor-donor NIR-II dye enables selective organ bioimaging](https://doi.org/10.1016/j.snb.2026.141435)
+
+**Authors:** Zimu Yuan, Shengjie Ma, Tianyang Han, Chengbin Zhang, Hui Li, Shoujun Zhu, Xin Wang  
+**Venue/category:** Sensors and Actuators B: Chemical  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.snb.2026.141435`  
+**Source(s):** Crossref  
+**Keyword score:** 24  
+**Matched:** bioimaging, nir-ii  
+
+---
+
+### 4. [A benzothiazole-based fluorescent probe for rapid spectroscopic detection of cysteine and bioimaging in cells and zebrafish](https://doi.org/10.1016/j.saa.2026.128749)
+
+**Authors:** Hongwei Zhao, Yudian Shen, Yazhou Jian  
+**Venue/category:** Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy  
 **Date:** 2027-01-01  
-**DOI:** `10.1039/d6tb02476a`  
+**DOI:** `10.1016/j.saa.2026.128749`  
 **Source(s):** Crossref  
 **Keyword score:** 21  
-**Matched:** fluorescence imaging, nir-ii  
-
-**Abstract**
-
-Although research on tumor imaging has made considerable progress in recent years, imaging of lung metastatic lesions remains a challenge due to their diffuse distribution and weak signals. To this...
+**Matched:** bioimaging, fluorescent probe  
 
 ---
 
-### 2. [Millimeter-scale wireless bioelectronic sensor networks for neonatal and pediatric intensive care](https://www.semanticscholar.org/paper/23cac2ec2dd01ef3ea5725061369c6380037b047)
+### 5. [Synthesis of aqueous- dispersible ZnGa 2 O 4 -based nanoparticles for near infrared fluorescence imaging](https://doi.org/10.1039/d6na00730a)
 
-**Authors:** X. Li, Y. Wang, G. Wang, P. Fok, S. Cha, A.-E. Xu, V.-Y. Chen, X. Jiang, D. Faucher, P. Lamer, A. Maximov, M. Zhou et al.  
-**Venue/category:** medRxiv  
-**Date:** 2026-12-21  
-**DOI:** `10.64898/2026.12.19.26370680`  
-**Source(s):** Crossref, Semantic Scholar  
+**Authors:** Yujie Xue, Di Sun, Briley Zhang, Blessing O. Okosun, Lauren N. Rosenberg, Colin K. Combs, Aabiskar Subedi, Mehmet Ozdogan, Nuri Oncel, Diane C. Darland, Julia Xiaojun Zhao  
+**Venue/category:** Nanoscale Advances  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6na00730a`  
+**Source(s):** Crossref  
 **Keyword score:** 19  
-**Matched:** bioelectronic, bioelectronic sensor  
+**Matched:** fluorescence imaging, near infrared fluorescence  
 
 **Abstract**
 
-Continuous physiological monitoring is central to neonatal and pediatric intensive care, yet conventional systems compete for limited skin area, interfere with caregiving, and require infrastructure often unavailable in resource-limited settings. Here, we present a family of millimeter-scale wireless bioelectronic button sensors that form time-synchronized, anatomically configurable networks for comprehensive physiological monitoring. Four sensor variants, each with a footprint of less than 1 sq. cm, support continuous assessment of cardiac activity, respiration, blood oxygenation, temperature, motion, and body sounds. Interchangeable power modules permit battery replacement without disturbing the sensor-skin interface. Clinical studies in 14 preterm infants, including five weighing 1,000 g or less, and 14 pediatric cardiac intensive care patients demonstrate flexible, multisite monitoring that accommodates fragile skin, surgical dressings, and existing life-support equipment. Together, extreme miniaturization, modular reusability, low consumable requirements, and compatibility with portable smart devices establish a technological foundation for straightforward, affordable deployment of advanced physiological monitoring, with particular relevance to low- and middle-income countries.
+ZnGa 2 O 4 (ZGO) based nanomaterials synthesized for imaging and bioapplications.
 
 ---
 
-### 3. [Portable temperature-compensated electrochemical sensing system based on bath ball-like SnS2/AuNPs/rGO for ultrasensitive real-time POCT of uric acid](https://doi.org/10.1016/j.bios.2026.119529)
+### 6. [HOF-on-MOF photogate-enabled organic photoelectrochemical transistor with enzyme-orchestrated DNAzyme cascade amplification for bioelectronic sensing](https://doi.org/10.1016/j.cej.2026.185573)
 
-**Authors:** Quanwang Liu, Zhuang Sun, Kaiqiang Sun, Junhao Chen, Tao Cai, Yuezhong Wang, He Li, Nan Jiang, Yangguang Zhu, Chen Ye, Houmeng Yang, Hsu-Sheng Tsai et al.  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119529`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 4. [A gradient-exposure organoid-on-chip reveals fraction-dependent temporal dysregulation of developmental proteins in cerebral organoids under sustained low-dose inflammation](https://doi.org/10.1016/j.bios.2026.119530)
-
-**Authors:** Shi He, Haoni Yan, Hengxing Su, Yujie Shi, Jiahui Ding, Yuan Xu, Zimeng Shi, Kaiyuan Li, Aili Kuerbanjiang, Zhaojia Zhu, Zixuan Yuan, Wenqiong Su et al.  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119530`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 5. [Intraoperative indocyanine green near-infrared fluorescence-guided resection of mediastinal hemolymphangioma: a case report and literature review](https://doi.org/10.1186/s12893-026-04394-x)
-
-**Authors:** Zhijian Liang, Jiahui Mi, Huimin Zhao, Hao Li, Jian Zhou  
-**Venue/category:** BMC Surgery  
-**Date:** 2026-12-21  
-**DOI:** `10.1186/s12893-026-04394-x`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** fluorescence imaging, near-infrared fluorescence  
-
-**Abstract**
-
-Abstract Background Mediastinal hemolymphangioma is an extremely rare congenital vascular malformation. Owing to its nonspecific radiological features and its frequent location within mediastinal adipose tissue, preoperative diagnosis and intraoperative identification of tumor boundaries remain challenging. Indocyanine green (ICG)-guided near-infrared fluorescence imaging has emerged as a promising technique for tumor localization and surgical navigation; however, its application in mediastinal hemolymphangioma has not been reported. Case presentation A 61-year-old man was incidentally found to have a 3.0 × 3.3 cm mass in the right cardiophrenic angle on chest computed tomography. Twenty-four hours before surgery, the patient received intravenous indocyanine green at a dose of 5 mg/kg. During video-assisted thoracoscopic surgery, the lesion exhibited indistinct margins under conventional white-light imaging because it was embedded within mediastinal fat. In contrast, near-infrared fluorescence imaging provided clear lesion-to-background contrast, facilitating intraoperative localization and en bloc resection while preserving adjacent normal mediastinal structures. Ex vivo fluorescence imaging showed persistent fluorescence retention, with a tumor-to-background ratio of 1.69. Histopathological examination demonstrated dilated vascular and lymphatic channels, and immunohistochemical staining was positive for CD31 and D2-40, confirming the diagnosis of hemolymphangioma. The patient recovered uneventfully and remained disease-free at the 6-month follow-up. Conclusions To our knowledge, this is the first reported clinical application of intraoperative ICG fluorescence-guided resection for mediastinal hemolymphangioma. Near-infrared fluorescence imaging provided useful intraoperative contrast and facilitated lesion localization and minimally invasive resection. The strong fluorescence signal observed in the tumor may be associated with abnormal vascular permeability and impaired lymphatic drainage. This technique may represent a valuable adjunct for the surgical management of rare mediastinal tumors.
-
----
-
-### 6. [Fluorescence Labeling of Metastatic Lymph Nodes for Rectal Cancer in Mouse Model Using Humanized Anti-CEA Antibody: Potential for Intraoperative Staging and Fluorescence Guided Surgery](https://doi.org/10.1097/dcr.0000000000004577)
-
-**Authors:** Shanglei Liu, Kristin E. Cox, Siamak Amirfakhri, Aylin Din Parast Saleh, Thinzar M. Lwin, Robert M. Hoffman, Paul J. Yazaki, Michael Bouvet  
-**Venue/category:** Diseases of the Colon & Rectum  
-**Date:** 2026-12-21  
-**DOI:** `10.1097/dcr.0000000000004577`  
-**Source(s):** Crossref  
-**Keyword score:** 13  
-**Matched:** fluorescence imaging, near-infrared fluorescence  
-
-**Abstract**
-
-BACKGROUND: Accurate intraoperative identification of metastatic lymph nodes in rectal cancer remains limited by conventional techniques and may compromise staging and oncologic resection. OBJECTIVE: To evaluate tumor-targeted near-infrared fluorescence imaging using a humanized anti-carcinoembryonic antigen antibody conjugated to IRDye800 (M5A-IRDye800) for detection of metastatic lymph nodes. DESIGN: Prospective preclinical study. SETTINGS: University-based animal laboratory. PATIENTS: Eight athymic nude mice with orthotopic HT-29 rectal cancers. INTERVENTIONS: Orthotopic tumor implantation, tumor growth, followed by intravenous M5A-IRDye800 administration. Near-infrared imaging was performed 48 hours post-injection with subsequent lymph node harvest and histologic analysis. MAIN OUTCOME MEASURES: Correlation of fluorescence signal with histologically confirmed metastasis and tumor-to-background ratio. RESULTS: Thirty-eight lymph nodes (22 para-aortic, 16 inguinal) were analyzed. Fluorescence signal demonstrated complete concordance with histologically confirmed metastases. All metastatic nodes were para-aortic, whereas all inguinal nodes were benign. Median Tumor to Background Ratio for fluorescence was 4.93 (interquartile range [IQR], 4.56-7.24) in metastatic lymph nodes, compared with 2.15 (IQR, 1.34-2.33) in benign para-aortic lymph nodes and 1.97 (IQR, 1.30-3.39) in benign inguinal lymph nodes, enabling reliable discrimination. LIMITATIONS: Small sample size and use of a murine model limit generalizability. Lateral pelvic lymph nodes were not assessable. CONCLUSIONS: M5A-IRDye800 enables selective, high-contrast identification of metastatic lymph nodes in rectal cancer with strong histopathologic correlation. Tumor-targeted fluorescence imaging may enhance intraoperative nodal assessment and warrants further translational investigation. (See Video Abstract )
-
----
-
-### 7. [A pH-adaptive hydrogel biosensor array for intelligent wound management](https://doi.org/10.1093/nsr/nwag783)
-
-**Authors:** Ya-Hsin Pai, Chen Xu, Fan Wu, Renyang Zhu, Wenlin Li, Huajiang Chen, Shengqiang Bai, Ziqi Liang, Lidong Chen  
-**Venue/category:** National Science Review  
-**Date:** 2026-12-21  
-**DOI:** `10.1093/nsr/nwag783`  
-**Source(s):** Crossref  
-**Keyword score:** 10  
-**Matched:** bioelectronic, biosensor  
-
-**Abstract**
-
-Abstract Wound management represents one of the most significant burdens in personal healthcare wherein impaired healing of skin wounds from ambient infection and metabolic disorders poses critical challenges. Clinical practice urgently demands technologies capable of integrated, holistic tracking of the complex wound microenvironment, as indicated by the temporal variation of temperature and pH levels in response to a sequence of inflammation and tissue repair, while a negative pressure is employed for therapeutic wound healing. Herein, we develop a prototypical sensor array comprising 16 self-regulated, biocompatible/degradable silk fibroin hydrogels that contain epidermal growth factors, with each serving as a multifaceted sensing unit that couples ionic thermoelectric and piezoelectric behaviors with pH sensitivity. This allows real-time transformation of local biochemical and physical dynamics of skin wound into pH-responsive temperature/pressure-transduced electrical signals, which enable spatially resolved monitoring of the entire healing status. We reveal that the array device adaptively orchestrates the early-stage alkaline/hyperthermic wounds that activate strong ion-induced electric fields to inhibit infection and promote wound closure, with the later pronounced self-degradation of hydrogels to release growth factors. Our findings establish a self-powered and clinically translatable bioelectronic platform that redefines intelligent wound care.
-
----
-
-### 8. [Covalent organic framework confinement and adaptable coupling layer enabling tough, low-impedance iontronic skin for multifunctional sensing and human motion recognition](https://doi.org/10.1016/j.cej.2026.185336)
-
-**Authors:** Dingxin Yin, Pengmin Liu, Yu Zhao, Jinfeng Zhu, Jiaru Chen, Svetlana Yurievna Voronina, Ajit K. Katiyar, Shuang Li, Ruifang Guan, Shuhua Yang, Duxia Cao, Yongju Gao et al.  
+**Authors:** Xiao-Mei Shi, Pengyin Li, Zhen Wang, Linhong Deng, Gao-Chao Fan  
 **Venue/category:** Chemical Engineering Journal  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.185336`  
+**DOI:** `10.1016/j.cej.2026.185573`  
+**Source(s):** Crossref  
+**Keyword score:** 19  
+**Matched:** bioelectronic, electrochemical transistor  
+
+---
+
+### 7. [Capture-SELEX of DNA aptamers for light-up fluorescent detection of gentamicin and neomycin](https://doi.org/10.1016/j.bios.2026.119527)
+
+**Authors:** Sihan Wang, Ziyao Yan, Renwei Liu, Yang Song, Jianzhong Shen, Juewen Liu  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119527`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 8. [An active-matrix digital microfluidics platform for contamination-controlled metagenomic next-generation sequencing library preparation](https://doi.org/10.1016/j.bios.2026.119520)
+
+**Authors:** Yange Wang, Bingbing Zhang, Tong Wang, Yihan Yao, Yong Chang, Jiajian Ji, Juan Long, Yili Wang, Siyi Hu, Jie Zhang, Li Yang, Zhenglin Yang et al.  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119520`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 9. [Financing the Future of Care for Stretchable and Wearable Health Devices](https://doi.org/10.4018/979-8-2600-6011-7.ch008)
+
+**Authors:** Ravindra Kumar, Nikhil Sirohi, Kavita Singh  
+**Venue/category:** Advances in Computational Intelligence and Robotics  
+**Date:** 2027-01-08  
+**DOI:** `10.4018/979-8-2600-6011-7.ch008`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** conductive polymer, epidermal electronics, electronic skin  
+
+**Abstract**
+
+Stretchable electronics is a unique and emerging field of electronics within the wider movement. Traditional wearables all involve some sort of rigid circuit board in a watch, ring or chest strap. They're helpful, but to a degree that remains outside of experiencing the body. Such devices, however, are not stretchable, so the researchers in the United States have developed a range of alternatives thin films, elastomeric substrates, serpentine metal interconnects, conductive polymers, liquid metals and soft hydrogels which change shape to bend, twist, and stretch like human skin. One of the key characteristics of epidermal electronics (also known as electronic skins) is that they sit comfortably without falling off for several days and have stable contact with tissue, while minimizing motion artifacts that can result from rigid sensors. The more contact the better, and high quality contacts is the building block of every clinical and business charge.
+
+---
+
+### 10. [Biomass-derived fluorescent carbon dots as optical probe for bioimaging of plant tissue under salinity stress](https://doi.org/10.1039/d6ma01615d)
+
+**Authors:** Farwa Nurjis, Rahat Ullah, Shahzad Anwar, Aziz Ur Rahman, Aleena Zahid, Hina Ali  
+**Venue/category:** Materials Advances  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6ma01615d`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** bioimaging  
+
+**Abstract**
+
+Carbon Dots (CDs) have emerged as a promising fluorescent tool for bioimaging owing to their photostability, biocompatibility, and multicolor emission characteristics. In this study, we report the microwave assisted synthesis...
+
+---
+
+### 11. [Indocyanine Green Fluorescence-guided Surgery in Oral Cancer: A Systematic Review](https://doi.org/10.4103/wkmj.wkmj_101_26)
+
+**Authors:** Yerkezhan B. Gazizova, Ulykbek Y. Kairov, Aizhan T. Bekisheva, Dinara A. Begimbetova, Abay K. Makishev, Assiya Maratovna Kukanova  
+**Venue/category:** West Kazakhstan Medical Journal  
+**Date:** 2026-12-22  
+**DOI:** `10.4103/wkmj.wkmj_101_26`  
+**Source(s):** Crossref  
+**Keyword score:** 12  
+**Matched:** fluorescence imaging, nir fluorescence  
+
+**Abstract**
+
+A BSTRACT Indocyanine green (ICG)-based near-infrared (NIR) fluorescence imaging is increasingly investigated as an intraoperative navigation technique in oral cancer surgery. Its potential applications include real-time visualization of lymphatic drainage and sentinel lymph nodes (SLNs), as well as assessment of primary tumor and resection margins. However, differences in ICG administration protocols, imaging systems, outcome definitions, and histopathological validation limit direct comparison between published studies. The objective of the study is to systematically review the available clinical evidence on the use of ICG fluorescence-guided surgery in oral cancer, with particular emphasis on SLN mapping and intraoperative assessment of resection margins. A systematic literature search was conducted in PubMed/MEDLINE and Scopus for studies published from January 2016 to August 2026. Clinical studies evaluating ICG-based NIR fluorescence imaging in patients with oral cancer were considered eligible. The review focused on two major applications: fluorescence-guided SLN mapping and intraoperative assessment of primary tumor and resection margins. Data on study design, patient characteristics, ICG administration protocols, imaging systems, fluorescence detection, histopathological verification, diagnostic performance, and clinically relevant surgical outcomes were extracted and qualitatively synthesized. Study selection was performed in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 framework. The available evidence demonstrates the technical feasibility of ICG fluorescence imaging for real-time visualization of lymphatic drainage and intraoperative identification of SLNs in oral cancer. ICG may complement radionuclide-based mapping by providing direct optical visualization during surgery; however, fluorescence identifies lymphatic drainage rather than metastatic involvement, which requires histopathological confirmation. Studies evaluating intravenous ICG for primary tumor and resection-margin assessment demonstrate detectable tumor-to-background fluorescence contrast, but the signal is not tumor-specific and may also occur in inflammatory or hypervascular tissues. Considerable heterogeneity was observed in ICG dose and route of administration, timing of imaging, NIR imaging systems, definitions of fluorescence positivity, and reference standards, limiting direct comparison of diagnostic performance across studies. ICG fluorescence-guided surgery is a promising adjunctive technique for intraoperative navigation in oral cancer, particularly for SLN mapping and identification of areas requiring targeted assessment of resection margins. Current evidence does not support fluorescence as a substitute for histopathological verification or established oncological principles. Standardized imaging protocols and prospective multicenter studies with predefined diagnostic and clinically relevant surgical endpoints are required to determine the independent clinical value of ICG-guided surgery.
+
+---
+
+### 12. [A Multi-modal Phantom for Validating Hyperspectral and Fluorescence Imaging Systems in Brain Tumour Resection](https://doi.org/10.1007/978-3-032-42648-2_24)
+
+**Authors:** Abhaya Thayaparan, Frédéric Lange, Arthur Gautheron, Bruno Montcel, Ilias Tachtsidis  
+**Venue/category:** Advances in Experimental Medicine and Biology  
+**Date:** 2026-12-23  
+**DOI:** `10.1007/978-3-032-42648-2_24`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** fluorescence imaging  
+
+---
+
+### 13. [Toward Humanoid Tactile Intelligence: Scaling Iontronic Skins from Sensing to Cognition](https://doi.org/10.3390/aisens0004781773)
+
+**Authors:** Zhibin Li, Junli Shi, Taihong Wang, Chaoyang Song, Chuan Fei Guo  
+**Venue/category:** AI Sensors  
+**Date:** 2026-12-22  
+**DOI:** `10.3390/aisens0004781773`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
 **Matched:** iontronic  
 
+**Abstract**
+
+Humanoid robots rely on touch to perceive their physical surroundings and manipulate objects. Iontronic skins can combine sensing functions with mechanical compliance. However, a sensory system in a robotic system requires coordinated sensing, readout, and interpretation. This review examines these challenges through three interconnected themes: iontronic sensing, signal modulation, and tactile cognition. Focusing on iontronic sensors, we discuss sensing mechanisms, ionic dynamics, and material and structural designs for reliable, scalable skin integration. We then review electrical readout interfaces, array addressing, signal encoding, and near-sensor processing, highlighting how these strategies determine the spatial and temporal information available for tactile perception. We further explore tactile learning, edge inference, multimodal fusion, and tactile-guided decision-making, drawing on related tactile technologies where iontronic demonstrations remain limited. Finally, we outline challenges and future directions in long-term reliability, task-adaptive acquisition, transferable tactile representations, and closed-loop robotic interaction. By connecting iontronic sensing with information processing and embodied intelligence, this review provides a framework for advancing large-scale iontronic skins toward dexterous manipulation, whole-body perception, and safe human–robot interaction.
+
 ---
 
-### 9. [Clinical value of indocyanine green fluorescence imaging in laparoscopic cholecystectomy: a retrospective analysis of inflammatory burden and perioperative outcomes](https://doi.org/10.1186/s40001-026-05662-5)
+### 14. [Respiration-Synchronized Bioelectronic System Restores Hypoglossal Neuromuscular Function under Chronic Intermittent Hypoxia](https://doi.org/10.1021/acsnano.6c17012)
 
-**Authors:** Yang Wang, Chengfei Shi, Lingbo Dai, Qian Fang, Tianfu Wen, Yao Lu  
-**Venue/category:** European Journal of Medical Research  
-**Date:** 2026-12-21  
-**DOI:** `10.1186/s40001-026-05662-5`  
+**Authors:** Fujie Song, Haijiang Liu, Jue Song, Wei Huang, Wentao Cao, Feng Chen, Yuehua Liu  
+**Venue/category:** ACS Nano  
+**Date:** 2026-12-22  
+**DOI:** `10.1021/acsnano.6c17012`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** bioelectronic  
+
+**Abstract**
+
+Abstract Repeated collapse of the upper airway in obstructive sleep apnea causes chronic intermittent hypoxia (CIH), which can weaken hypoglossal neuromuscular regulation. Existing interventions mainly aim at transiently activating upper-airway muscles, leaving CIH-associated hypoglossal neuromuscular injury unaddressed. Here, we developed a respiration-synchronized bioelectronic system (ReSBS) that harvested thoracic respiratory effort as an endogenous power source for targeted hypoglossal nerve stimulation. The system consisted of a cuff electrode and a thoracically implanted triboelectric nanogenerator based on poly(methyl methacrylate) and poly(vinylidene fluoride)/zeolitic imidazolate framework-8 (ZIF-8) electrospun film, converting thoracic deformation into battery-free, respiration-coupled electrical pulses. The addition of ZIF-8 enhanced charge trapping and electromechanical conversion. In CIH-exposed Schwann cells, ReSBS-generated stimulation increased proliferation, migration, process extension, and secretion of neurotrophins, accompanied by changes in calcium channel signaling and increased phosphorylation of CaMKII, PI3K, and AKT. In CIH-treated rats, ReSBS maintained respiration-driven electrical performance, partially restored neural function and genioglossus contractile performance, expanded upper-airway dimensions and reduced the rate of prolonged breath intervals. By transforming breathing movements including pathology-relevant respiratory effort into a therapeutic bioelectrical input, this work establishes a self-powered strategy for sustained neuromuscular recovery to compensate for the limitations of existing interventions.
+
+---
+
+### 15. [High-speed volumetric fluorescence imaging of neuronal activity, muscle dynamics, and algal motility by image-scanning oblique plane microscopy, with a spinning-disk confocal comparison](https://doi.org/10.6019/s-biad4663)
+
+**Authors:** Yusuke Tomina  
+**Venue/category:** BioStudies Database  
+**Date:** 2026-12-22  
+**DOI:** `10.6019/s-biad4663`  
 **Source(s):** Crossref  
 **Keyword score:** 9  
 **Matched:** fluorescence imaging  
 
 ---
 
-### 10. [From Thermally Activated Delayed Fluorescence to Room Temperature Phosphorescence in Spirofluorene-Bridged N-Heterotriangulenes upon Substitution](https://doi.org/10.1039/d6qm00803h)
+### 16. [High-speed fluorescence imaging of perforation-driven breakup from spill-return pressure-swirl atomizers: Hole growth and breakup length](https://doi.org/10.1063/5.0357335)
 
-**Authors:** Angelina Jocic, Anna Weidlich, Mahni Fatahi, Jiska Dannenberger, Frank - Rominger, Andreas Dreuw, Eli Zysman-Colman, Milan Kivala  
-**Venue/category:** Materials Chemistry Frontiers  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6qm00803h`  
+**Authors:** Milan Maly, Ondrej Cejpek, Marcel Sapik, Edouard Berrocal, Leonardo Pereira Tamasi, S. K. Vankeswaram, Jan Jedelsky  
+**Venue/category:** Physics of Fluids  
+**Date:** 2026-12-22  
+**DOI:** `10.1063/5.0357335`  
 **Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** thermally activated delayed fluorescence  
-
-**Abstract**
-
-Two novel spiro-fluorene-bridged N-heterotriangulenes substituted with either cyano- or 4-cyanophenyl groups at the peripheral fluorenyl flanks were synthesized via different synthetic approaches and investigated in solution and in rigid polymer...
-
----
-
-### 11. [A comprehensive review of flexible gas sensors: substrates, material integration, stretchable electrode design, integration of IoT and machine learning applications](https://doi.org/10.1016/j.microc.2026.120665)
-
-**Authors:** Jian Feng, Xiaoyun Ding, Yuwen Bao, Rong Li, Liang Zhu, Xiaohong Xia  
-**Venue/category:** Microchemical Journal  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.microc.2026.120665`  
-**Source(s):** Crossref  
-**Keyword score:** 7  
-**Matched:** stretchable electrode  
-
----
-
-### 12. [Azoheteroarene Photoswitches Serving as Reversibly Turn‐On Fluorescence Modulators for Traditional Amine‐Based Fluorophores](https://doi.org/10.1002/chem.72012)
-
-**Authors:** Sk Majid Box, Tanmoy Samanta, Satyajit Bera, Supriya Bhunia, Arpan Das, Subhas Samanta  
-**Venue/category:** Chemistry – A European Journal  
-**Date:** 2026-12-21  
-**DOI:** `10.1002/chem.72012`  
-**Source(s):** Crossref  
-**Keyword score:** 6  
+**Keyword score:** 9  
 **Matched:** fluorescence imaging  
 
 **Abstract**
 
-ABSTRACT Photoswitches that reversibly modulate fluorescence emission are vital for high‐resolution fluorescence imaging and ultra‐high‐density optical data storage devices. But most photoswitches are intrinsically non‐fluorescent due to the competing isomerization process, thus compounding the challenge associated with the persistent need to engineer visible light‐sensitive fluorescent photoswitches. This study marks the first instance wherein novel azoheteroarene photoswitches were employed to produce an array of 2‐(4‐aminophenyl)benzothiazole fluorophore‐modified azoheteroarenes displaying ICT‐activated turn‐on fluorescence photoswitching. They manifested considerable resistance to photofatigue, and cis half‐lives ranged from hours to months. The azoimidazole–modified fluorophore that responds to visible light demonstrated comparatively elevated fluorescence quantum yields with a high percentage of reversible trans/cis isomerization. Computational findings suggest that charge transfer originates at the heteroaryl donor and is directed toward the benzothiazole acceptor via the azo‐linker donor within the S 1 state of the cis ‐isomer. Switches characterized by (near) perpendicular T‐shaped cis geometries significantly amplify ICT‐induced fluorescence emission. Finally, this methodology was generalized through the conversion of 4‐aminophthalimide, a conventional fluorophore, into an azoimidazole‐derived fluorophore, which demonstrated turn‐on fluorescence with good isomerization yields under visible light. The present research demonstrates proof‐of‐concept and unveils a highly encouraging new direction for converting aromatic‐amine‐based fluorophores into photoswitchable variants.
+Conical liquid sheets discharged from pressure-swirl atomizers can disintegrate by aerodynamic wave growth or by nucleation and expansion of perforations. Perforation-driven breakup is poorly understood, particularly for spill-return (SR) atomizers in which the spill-to-feed ratio, SFR, also controls the sheet dynamics. High-speed laser-induced fluorescence visualization was applied to conical sheets from seven SR atomizer configurations, operated with water (W), a water–surfactant solution (W + S), and a water–glycerol mixture with surfactant (W + G) at 40 and 80 kPa injection pressure and SFR up to 0.7. Most cases are in the long-wave regime, with a gas Weber number in the range Weg ≈ 0.1–1.9. Linear stability theory nevertheless overpredicts the breakup length, Lb, by an order of magnitude, and perforation-driven breakup was dominant. The breakup length correlates as Lb∝vTCo−0.68[tan(β/2)]−1.62, where vTCo is the Taylor–Culick retraction velocity at the exit film thickness and β the spray cone angle. The exponent of vTCo is close to the value of −2/3 predicted by the hole-coverage model. For W, the hole expansion rates agree with vTC at the local film thickness within about 35%. For the surfactant-laden W + S and W + G, the equilibrium surface tension underestimates the rate by factors of about 2.4 and 1.9, and for W + S, the surface tension of the solvent brings it into the water range. The hole-coverage model then gives a nucleation rate about an order of magnitude lower for W + S than for W, so the longer W + S sheets are attributed to rarer nucleation, not slower expansion.
+
+---
+
+### 17. [Surface-engineered paper-based fluorescence biointerface for monitoring bacterial extracellular proteolytic activity](https://doi.org/10.1016/j.mtcomm.2026.116930)
+
+**Authors:** Cláudia A. Silva, Eduarda Oliveira, Vanessa F. Cardoso, Filipe S. Silva, Tzanko Tzanov, Margarida M. Fernandes  
+**Venue/category:** Materials Today Communications  
+**Date:** 2027-01-01  
+**DOI:** `10.1016/j.mtcomm.2026.116930`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** biointerface  
 
 ---
