@@ -1,248 +1,146 @@
-# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-22
+# Bioelectronics + Bioimaging Daily Literature Tracker — 2026-12-23
 
-- **New candidate records across sources:** 173
-- **Papers passing keyword filter:** 17
+- **New candidate records across sources:** 102
+- **Papers passing keyword filter:** 10
 - **Sources:** Semantic Scholar, Crossref, arXiv
 - **Cost:** $0 (no paid API / no LLM)
 
 ## New papers
 
-### 1. [Artificial Intelligence in Wearable Bioelectronics for Smart Healthcare](https://doi.org/10.4018/979-8-2600-6011-7.ch002)
+### 1. [Self-Healing Ionotronic Hydrogel Electrode for Functional Electrical Stimulation-Based Monitoring of Parkinson's Disease](https://doi.org/10.47836/pbs.119.10)
 
-**Authors:** Shikha Arora, Rajesh Verma, Prateek Srivastava  
-**Venue/category:** Advances in Computational Intelligence and Robotics  
-**Date:** 2027-01-08  
-**DOI:** `10.4018/979-8-2600-6011-7.ch002`  
-**Source(s):** Crossref  
-**Keyword score:** 32  
-**Matched:** bioelectronics, bioelectronic, wearable bioelectronics, biosensor  
-
-**Abstract**
-
-Wearable bioelectronics is an emerging interdisciplinary research area that is changing the face of modern health care. This field integrates flexible electronics, biosensors, and continuously monitored physiological parameters. Devices such as smart watches, skin-worn patches, textile-integrated sensors, and implantable micro-systems are able to collect real-time data on vital signs, biochemical indicators, movements, and environmental interactions. The integration of multiple types of multi-modal signals along with artificial intelligence creates clinically relevant insights. AI algorithms can recognize patterns in large volumes of noisy data, predict possible adverse events, and suggest personalized interventions. As such, AI algorithms are contributing to a transition from episodic and clinic-focused smart health care to patient-centric, proactive, “always-on” smart health care. ML and DL algorithms can extract key features from complex biological signals.
-
----
-
-### 2. [Elastic Cloud Architectures for Scalable IoMT and Wearable Bioelectronics Data Integration in Smart Healthcare](https://doi.org/10.4018/979-8-2600-6011-7.ch006)
-
-**Authors:** Pratibimb Gupta  
-**Venue/category:** Advances in Computational Intelligence and Robotics  
-**Date:** 2027-01-08  
-**DOI:** `10.4018/979-8-2600-6011-7.ch006`  
+**Authors:** Nurul Aleeya Mohd Radzuan, Nurdiana Nordin  
+**Venue/category:** From Natural Resources to Smart Functional Materials: Innovations in Environmental, Energy, and Biomedical Applications  
+**Date:** 2026-12-25  
+**DOI:** `10.47836/pbs.119.10`  
 **Source(s):** Crossref  
 **Keyword score:** 29  
-**Matched:** bioelectronics, bioelectronic, wearable bioelectronics  
+**Matched:** bioelectronics, bioelectronic, wearable bioelectronics, hydrogel electrode  
 
 **Abstract**
 
-Internet of Medical Things (IoMT) and wearable bioelectronics gadgets are finding more applications in continuous physiological and behavioural monitoring of smart healthcare settings. Three AWS-native cloud-ingestion architectures of AWS IoT Core, AWS Kinesis Data Streams plus AWS Lambda, and AWS SQS plus AWS Lambda are tested in this chapter in a distributed Locust-based workload-emulation system. The testbed simulates high numbers of smart-home and wearable-IoMT devices and uses behaviourally realistic traffic patterns based on the FraViVo elderly-care dataset. The architectures are contrasted in the following areas: end-to-end latency, reliability in message delivery, built-in security, and cost of infrastructure. Batched SQS using Lambda gave the lowest estimated cost of infrastructure and asynchronous ingestion reliability, albeit at a higher latency. The results offer insightful implications for the process of choosing scaled cloud architectures of wearable bioelectronics and IoMT-enabled smart healthcare systems.
+Parkinson’s disease (PD) is a rapidly increasing neurodegenerative disorder characterized by motor and non-motor symptoms, with tremor being one of the most common and clinically significant manifestations. Tremor affects up to 75% of patients during disease progression and remains difficult to manage due to its complex neurophysiological origins involving multiple neurotransmitter systems beyond dopaminergic dysfunction (Abusrair et al., 2022; Dirkx & Bologna, 2022). Although current therapies can alleviate symptoms, no treatment has been proven to halt or reverse disease progression, leaving patients dependent on long-term symptom management strategies (Bloem et al., 2021). Wearable technologies have gained increasing attention for monitoring Parkinson’s disease due to their ability to capture continuous, real-world motor data outside clinical settings, thereby improving diagnostic accuracy and enabling remote assessment of symptom fluctuations (H. Li et al., 2025; Mughal et al., 2022). However, most existing wearable devices rely on rigid or semi-rigid electronics that are mechanically incompatible with human skin, leading to discomfort, poor adhesion, and unstable signal acquisition during motion (Yang et al., 2021; Yuk et al., 2019). Ionotronic hydrogels have therefore emerged as promising materials for wearable bioelectronics due to their softness, flexibility, and ionic conductivity, which closely resemble biological tissues (Bao et al., 2021; Yuk et al., 2019).
 
 ---
 
-### 3. [Amine modified donor-acceptor-donor NIR-II dye enables selective organ bioimaging](https://doi.org/10.1016/j.snb.2026.141435)
+### 2. [Engineering of emissive carbon dots as a multifunctional nanoprobe for rapid fluorescence imaging of living cells, dual-organelle tracking and zebrafish bioimaging](https://doi.org/10.1016/j.aca.2026.346714)
 
-**Authors:** Zimu Yuan, Shengjie Ma, Tianyang Han, Chengbin Zhang, Hui Li, Shoujun Zhu, Xin Wang  
-**Venue/category:** Sensors and Actuators B: Chemical  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.snb.2026.141435`  
-**Source(s):** Crossref  
-**Keyword score:** 24  
-**Matched:** bioimaging, nir-ii  
-
----
-
-### 4. [A benzothiazole-based fluorescent probe for rapid spectroscopic detection of cysteine and bioimaging in cells and zebrafish](https://doi.org/10.1016/j.saa.2026.128749)
-
-**Authors:** Hongwei Zhao, Yudian Shen, Yazhou Jian  
-**Venue/category:** Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.saa.2026.128749`  
+**Authors:** Haitham Saad Al-mashriqi, Xin Li, Samar S. Alaghbari, Murad M. Abualrejal, Awais Madni, Hongdeng Qiu, Jia Chen  
+**Venue/category:** Analytica Chimica Acta  
+**Date:** 2027-02-01  
+**DOI:** `10.1016/j.aca.2026.346714`  
 **Source(s):** Crossref  
 **Keyword score:** 21  
-**Matched:** bioimaging, fluorescent probe  
+**Matched:** bioimaging, fluorescence imaging  
 
 ---
 
-### 5. [Synthesis of aqueous- dispersible ZnGa 2 O 4 -based nanoparticles for near infrared fluorescence imaging](https://doi.org/10.1039/d6na00730a)
+### 3. [Ion-Electron Coupled Conductive Hydrogel Biointerface for High-Fidelity Electromyography Monitoring](https://doi.org/10.1021/acsapm.6c03686)
 
-**Authors:** Yujie Xue, Di Sun, Briley Zhang, Blessing O. Okosun, Lauren N. Rosenberg, Colin K. Combs, Aabiskar Subedi, Mehmet Ozdogan, Nuri Oncel, Diane C. Darland, Julia Xiaojun Zhao  
-**Venue/category:** Nanoscale Advances  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6na00730a`  
+**Authors:** Jintao Yuan, Yonghuan Chen, Minrui Long, Tianci Xu, Yi Wang, Tao Chen, Jinquan Li, Ying Lu  
+**Venue/category:** ACS Applied Polymer Materials  
+**Date:** 2026-12-23  
+**DOI:** `10.1021/acsapm.6c03686`  
 **Source(s):** Crossref  
-**Keyword score:** 19  
-**Matched:** fluorescence imaging, near infrared fluorescence  
+**Keyword score:** 20  
+**Matched:** biointerface, hydrogel electrode, conductive hydrogel  
 
 **Abstract**
 
-ZnGa 2 O 4 (ZGO) based nanomaterials synthesized for imaging and bioapplications.
+Abstract High-fidelity surface electromyography (sEMG) acquisition is essential for precise motion monitoring and intelligent human-machine interfaces, yet conventional bioelectrodes are often limited by high interfacial impedance, poor tissue adhesion, and insufficient dynamic signal stability. Herein, we develop a PAM-TA-rGO (PTrGO) composite hydrogel electrode based on a reduced graphene oxide (rGO)-enabled conductive biointerface. Tannic acid (TA) promotes the homogeneous dispersion of rGO within the polyacrylamide (PAM) network while simultaneously constructing continuous electron transport pathways and dynamic hydrogen-bonded interfacial structures, leading to synergistically enhanced conductivity, adhesion, and tissue adaptability. The resulting PTrGO hydrogel exhibits an electrical conductivity of 14.82 S·m–1 and an interfacial adhesion strength of 46 kPa, enabling a stable and low-impedance contact with skin. Benefiting from efficient ion-electron coupled transport, the PTrGO electrode achieves high signal-to-noise sEMG acquisition with an SNR of 27.15 dB, outperforming commercial Ag/AgCl electrodes. By further integrating the recorded sEMG signals with an artificial neural network, representative hand gestures are accurately recognized with an accuracy of 100%. This work presents an rGO-reinforced conductive biointerface strategy for high-performance flexible bioelectrodes and smart wearable devices.
 
 ---
 
-### 6. [HOF-on-MOF photogate-enabled organic photoelectrochemical transistor with enzyme-orchestrated DNAzyme cascade amplification for bioelectronic sensing](https://doi.org/10.1016/j.cej.2026.185573)
+### 4. [IMOC: An impedance-monitoring organoid chip with real-time assessment of drug responses in patient-derived tumor organoids](https://doi.org/10.1016/j.bios.2026.119474)
 
-**Authors:** Xiao-Mei Shi, Pengyin Li, Zhen Wang, Linhong Deng, Gao-Chao Fan  
+**Authors:** Zhenxing Shi, Xiaoxiao Zhang, Yun Jin, Yihang Wang, Jiawei Hu, Shuangda Miu, Jiangtao Li, Huiquan Wang  
+**Venue/category:** Biosensors and Bioelectronics  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.bios.2026.119474`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** bioelectronics, bioelectronic, biosensor  
+
+---
+
+### 5. [Fully Hydrogel-Based Triboelectric Nanogenerators with Patterned Active Layer and Conductive Hydrogel Electrodes](https://doi.org/10.1021/acsami.6c12528.s001)
+
+**Date:** 2026-12-23  
+**DOI:** `10.1021/acsami.6c12528.s001`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** hydrogel electrode, conductive hydrogel  
+
+---
+
+### 6. [A Reaction-Based Probe for Near-Infrared Fluorescence Enhancement, Ratiometric Sensing, and Smartphone-Assisted Detection of Hg2+](https://doi.org/10.1021/acsaom.6c00617)
+
+**Authors:** Yaoyu Chen, Nazanin Mosleh, Xiangcheng Sun  
+**Venue/category:** ACS Applied Optical Materials  
+**Date:** 2026-12-23  
+**DOI:** `10.1021/acsaom.6c00617`  
+**Source(s):** Crossref  
+**Keyword score:** 16  
+**Matched:** fluorescent probe, near-infrared fluorescence  
+
+**Abstract**
+
+Abstract Mercury ions (Hg2+) are highly toxic environmental contaminants, creating a need for sensitive, selective, and practical detection methods. In this work, we report the design and synthesis of a reaction-based fluorescent probe based on dicyanomethylene-4H-chromene (DCM) as a fluorophore and vinyl ether as a recognition unit for Hg2+ detection. The probe, compound 3, exhibits Hg2+-triggered cleavage of the vinyl ether group to generate a strongly emissive phenolic product. Under optimized DMSO/phosphate buffer conditions, the probe displayed a pronounced fluorescence turn-on response at approximately 702 nm upon excitation at 570 nm, as well as a concentration-dependent ratiometric response involving emission bands near 510 and 702 nm under 410 nm excitation. The probe provided limits of detection of 0.195 and 0.626 μM for the fluorescence enhancement and ratiometric detection modes, respectively. The probe showed high selectivity toward Hg2+ over multiple metal ions. In addition to spectroscopic detection, increasing Hg2+ concentrations produced visible color changes and progressively enhanced red-orange fluorescence under 365 nm UV illumination. Hg2+-induced emission color changes can be used to develop a portable sensor based on smartphone collected images and further RGB values, with the red-channel intensity exhibiting a strong linear correlation with Hg2+ concentration. Together, these complementary optical responses demonstrate that the probe provides a versatile sensing strategy combining fluorescence enhancement, ratiometric detection, and smartphone-assisted portable detection of Hg2+ in aqueous media.
+
+---
+
+### 7. [A blueprint for hydrated polymer networks as soft supercapacitors at living interfaces from network design to biointegrated devices](https://doi.org/10.1016/j.est.2026.126538)
+
+**Authors:** Nurdiana Nordin, Nurfarhanim Abu Bakar  
+**Venue/category:** Journal of Energy Storage  
+**Date:** 2027-03-01  
+**DOI:** `10.1016/j.est.2026.126538`  
+**Source(s):** Crossref  
+**Keyword score:** 9  
+**Matched:** biointegrated  
+
+---
+
+### 8. [Efficiency enhancement of green thermally activated delayed fluorescence OLEDs using rigid, thermally cross-linkable carbazolylcarbazoles as hole-transport materials](https://doi.org/10.1016/j.cej.2026.185080)
+
+**Authors:** Nargis Ali, Shahid Ameen, Chae Min Lee, DuHyeon Um, Jaemin Lee, Kyoungjin Choi, BongSoo Kim, Min Chul Suh  
 **Venue/category:** Chemical Engineering Journal  
 **Date:** 2027-01-01  
-**DOI:** `10.1016/j.cej.2026.185573`  
-**Source(s):** Crossref  
-**Keyword score:** 19  
-**Matched:** bioelectronic, electrochemical transistor  
-
----
-
-### 7. [Capture-SELEX of DNA aptamers for light-up fluorescent detection of gentamicin and neomycin](https://doi.org/10.1016/j.bios.2026.119527)
-
-**Authors:** Sihan Wang, Ziyao Yan, Renwei Liu, Yang Song, Jianzhong Shen, Juewen Liu  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119527`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 8. [An active-matrix digital microfluidics platform for contamination-controlled metagenomic next-generation sequencing library preparation](https://doi.org/10.1016/j.bios.2026.119520)
-
-**Authors:** Yange Wang, Bingbing Zhang, Tong Wang, Yihan Yao, Yong Chang, Jiajian Ji, Juan Long, Yili Wang, Siyi Hu, Jie Zhang, Li Yang, Zhenglin Yang et al.  
-**Venue/category:** Biosensors and Bioelectronics  
-**Date:** 2027-03-01  
-**DOI:** `10.1016/j.bios.2026.119520`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** bioelectronics, bioelectronic, biosensor  
-
----
-
-### 9. [Financing the Future of Care for Stretchable and Wearable Health Devices](https://doi.org/10.4018/979-8-2600-6011-7.ch008)
-
-**Authors:** Ravindra Kumar, Nikhil Sirohi, Kavita Singh  
-**Venue/category:** Advances in Computational Intelligence and Robotics  
-**Date:** 2027-01-08  
-**DOI:** `10.4018/979-8-2600-6011-7.ch008`  
-**Source(s):** Crossref  
-**Keyword score:** 16  
-**Matched:** conductive polymer, epidermal electronics, electronic skin  
-
-**Abstract**
-
-Stretchable electronics is a unique and emerging field of electronics within the wider movement. Traditional wearables all involve some sort of rigid circuit board in a watch, ring or chest strap. They're helpful, but to a degree that remains outside of experiencing the body. Such devices, however, are not stretchable, so the researchers in the United States have developed a range of alternatives thin films, elastomeric substrates, serpentine metal interconnects, conductive polymers, liquid metals and soft hydrogels which change shape to bend, twist, and stretch like human skin. One of the key characteristics of epidermal electronics (also known as electronic skins) is that they sit comfortably without falling off for several days and have stable contact with tissue, while minimizing motion artifacts that can result from rigid sensors. The more contact the better, and high quality contacts is the building block of every clinical and business charge.
-
----
-
-### 10. [Biomass-derived fluorescent carbon dots as optical probe for bioimaging of plant tissue under salinity stress](https://doi.org/10.1039/d6ma01615d)
-
-**Authors:** Farwa Nurjis, Rahat Ullah, Shahzad Anwar, Aziz Ur Rahman, Aleena Zahid, Hina Ali  
-**Venue/category:** Materials Advances  
-**Date:** 2027-01-01  
-**DOI:** `10.1039/d6ma01615d`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** bioimaging  
-
-**Abstract**
-
-Carbon Dots (CDs) have emerged as a promising fluorescent tool for bioimaging owing to their photostability, biocompatibility, and multicolor emission characteristics. In this study, we report the microwave assisted synthesis...
-
----
-
-### 11. [Indocyanine Green Fluorescence-guided Surgery in Oral Cancer: A Systematic Review](https://doi.org/10.4103/wkmj.wkmj_101_26)
-
-**Authors:** Yerkezhan B. Gazizova, Ulykbek Y. Kairov, Aizhan T. Bekisheva, Dinara A. Begimbetova, Abay K. Makishev, Assiya Maratovna Kukanova  
-**Venue/category:** West Kazakhstan Medical Journal  
-**Date:** 2026-12-22  
-**DOI:** `10.4103/wkmj.wkmj_101_26`  
-**Source(s):** Crossref  
-**Keyword score:** 12  
-**Matched:** fluorescence imaging, nir fluorescence  
-
-**Abstract**
-
-A BSTRACT Indocyanine green (ICG)-based near-infrared (NIR) fluorescence imaging is increasingly investigated as an intraoperative navigation technique in oral cancer surgery. Its potential applications include real-time visualization of lymphatic drainage and sentinel lymph nodes (SLNs), as well as assessment of primary tumor and resection margins. However, differences in ICG administration protocols, imaging systems, outcome definitions, and histopathological validation limit direct comparison between published studies. The objective of the study is to systematically review the available clinical evidence on the use of ICG fluorescence-guided surgery in oral cancer, with particular emphasis on SLN mapping and intraoperative assessment of resection margins. A systematic literature search was conducted in PubMed/MEDLINE and Scopus for studies published from January 2016 to August 2026. Clinical studies evaluating ICG-based NIR fluorescence imaging in patients with oral cancer were considered eligible. The review focused on two major applications: fluorescence-guided SLN mapping and intraoperative assessment of primary tumor and resection margins. Data on study design, patient characteristics, ICG administration protocols, imaging systems, fluorescence detection, histopathological verification, diagnostic performance, and clinically relevant surgical outcomes were extracted and qualitatively synthesized. Study selection was performed in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 framework. The available evidence demonstrates the technical feasibility of ICG fluorescence imaging for real-time visualization of lymphatic drainage and intraoperative identification of SLNs in oral cancer. ICG may complement radionuclide-based mapping by providing direct optical visualization during surgery; however, fluorescence identifies lymphatic drainage rather than metastatic involvement, which requires histopathological confirmation. Studies evaluating intravenous ICG for primary tumor and resection-margin assessment demonstrate detectable tumor-to-background fluorescence contrast, but the signal is not tumor-specific and may also occur in inflammatory or hypervascular tissues. Considerable heterogeneity was observed in ICG dose and route of administration, timing of imaging, NIR imaging systems, definitions of fluorescence positivity, and reference standards, limiting direct comparison of diagnostic performance across studies. ICG fluorescence-guided surgery is a promising adjunctive technique for intraoperative navigation in oral cancer, particularly for SLN mapping and identification of areas requiring targeted assessment of resection margins. Current evidence does not support fluorescence as a substitute for histopathological verification or established oncological principles. Standardized imaging protocols and prospective multicenter studies with predefined diagnostic and clinically relevant surgical endpoints are required to determine the independent clinical value of ICG-guided surgery.
-
----
-
-### 12. [A Multi-modal Phantom for Validating Hyperspectral and Fluorescence Imaging Systems in Brain Tumour Resection](https://doi.org/10.1007/978-3-032-42648-2_24)
-
-**Authors:** Abhaya Thayaparan, Frédéric Lange, Arthur Gautheron, Bruno Montcel, Ilias Tachtsidis  
-**Venue/category:** Advances in Experimental Medicine and Biology  
-**Date:** 2026-12-23  
-**DOI:** `10.1007/978-3-032-42648-2_24`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 13. [Toward Humanoid Tactile Intelligence: Scaling Iontronic Skins from Sensing to Cognition](https://doi.org/10.3390/aisens0004781773)
-
-**Authors:** Zhibin Li, Junli Shi, Taihong Wang, Chaoyang Song, Chuan Fei Guo  
-**Venue/category:** AI Sensors  
-**Date:** 2026-12-22  
-**DOI:** `10.3390/aisens0004781773`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** iontronic  
-
-**Abstract**
-
-Humanoid robots rely on touch to perceive their physical surroundings and manipulate objects. Iontronic skins can combine sensing functions with mechanical compliance. However, a sensory system in a robotic system requires coordinated sensing, readout, and interpretation. This review examines these challenges through three interconnected themes: iontronic sensing, signal modulation, and tactile cognition. Focusing on iontronic sensors, we discuss sensing mechanisms, ionic dynamics, and material and structural designs for reliable, scalable skin integration. We then review electrical readout interfaces, array addressing, signal encoding, and near-sensor processing, highlighting how these strategies determine the spatial and temporal information available for tactile perception. We further explore tactile learning, edge inference, multimodal fusion, and tactile-guided decision-making, drawing on related tactile technologies where iontronic demonstrations remain limited. Finally, we outline challenges and future directions in long-term reliability, task-adaptive acquisition, transferable tactile representations, and closed-loop robotic interaction. By connecting iontronic sensing with information processing and embodied intelligence, this review provides a framework for advancing large-scale iontronic skins toward dexterous manipulation, whole-body perception, and safe human–robot interaction.
-
----
-
-### 14. [Respiration-Synchronized Bioelectronic System Restores Hypoglossal Neuromuscular Function under Chronic Intermittent Hypoxia](https://doi.org/10.1021/acsnano.6c17012)
-
-**Authors:** Fujie Song, Haijiang Liu, Jue Song, Wei Huang, Wentao Cao, Feng Chen, Yuehua Liu  
-**Venue/category:** ACS Nano  
-**Date:** 2026-12-22  
-**DOI:** `10.1021/acsnano.6c17012`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** bioelectronic  
-
-**Abstract**
-
-Abstract Repeated collapse of the upper airway in obstructive sleep apnea causes chronic intermittent hypoxia (CIH), which can weaken hypoglossal neuromuscular regulation. Existing interventions mainly aim at transiently activating upper-airway muscles, leaving CIH-associated hypoglossal neuromuscular injury unaddressed. Here, we developed a respiration-synchronized bioelectronic system (ReSBS) that harvested thoracic respiratory effort as an endogenous power source for targeted hypoglossal nerve stimulation. The system consisted of a cuff electrode and a thoracically implanted triboelectric nanogenerator based on poly(methyl methacrylate) and poly(vinylidene fluoride)/zeolitic imidazolate framework-8 (ZIF-8) electrospun film, converting thoracic deformation into battery-free, respiration-coupled electrical pulses. The addition of ZIF-8 enhanced charge trapping and electromechanical conversion. In CIH-exposed Schwann cells, ReSBS-generated stimulation increased proliferation, migration, process extension, and secretion of neurotrophins, accompanied by changes in calcium channel signaling and increased phosphorylation of CaMKII, PI3K, and AKT. In CIH-treated rats, ReSBS maintained respiration-driven electrical performance, partially restored neural function and genioglossus contractile performance, expanded upper-airway dimensions and reduced the rate of prolonged breath intervals. By transforming breathing movements including pathology-relevant respiratory effort into a therapeutic bioelectrical input, this work establishes a self-powered strategy for sustained neuromuscular recovery to compensate for the limitations of existing interventions.
-
----
-
-### 15. [High-speed volumetric fluorescence imaging of neuronal activity, muscle dynamics, and algal motility by image-scanning oblique plane microscopy, with a spinning-disk confocal comparison](https://doi.org/10.6019/s-biad4663)
-
-**Authors:** Yusuke Tomina  
-**Venue/category:** BioStudies Database  
-**Date:** 2026-12-22  
-**DOI:** `10.6019/s-biad4663`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
----
-
-### 16. [High-speed fluorescence imaging of perforation-driven breakup from spill-return pressure-swirl atomizers: Hole growth and breakup length](https://doi.org/10.1063/5.0357335)
-
-**Authors:** Milan Maly, Ondrej Cejpek, Marcel Sapik, Edouard Berrocal, Leonardo Pereira Tamasi, S. K. Vankeswaram, Jan Jedelsky  
-**Venue/category:** Physics of Fluids  
-**Date:** 2026-12-22  
-**DOI:** `10.1063/5.0357335`  
-**Source(s):** Crossref  
-**Keyword score:** 9  
-**Matched:** fluorescence imaging  
-
-**Abstract**
-
-Conical liquid sheets discharged from pressure-swirl atomizers can disintegrate by aerodynamic wave growth or by nucleation and expansion of perforations. Perforation-driven breakup is poorly understood, particularly for spill-return (SR) atomizers in which the spill-to-feed ratio, SFR, also controls the sheet dynamics. High-speed laser-induced fluorescence visualization was applied to conical sheets from seven SR atomizer configurations, operated with water (W), a water–surfactant solution (W + S), and a water–glycerol mixture with surfactant (W + G) at 40 and 80 kPa injection pressure and SFR up to 0.7. Most cases are in the long-wave regime, with a gas Weber number in the range Weg ≈ 0.1–1.9. Linear stability theory nevertheless overpredicts the breakup length, Lb, by an order of magnitude, and perforation-driven breakup was dominant. The breakup length correlates as Lb∝vTCo−0.68[tan(β/2)]−1.62, where vTCo is the Taylor–Culick retraction velocity at the exit film thickness and β the spray cone angle. The exponent of vTCo is close to the value of −2/3 predicted by the hole-coverage model. For W, the hole expansion rates agree with vTC at the local film thickness within about 35%. For the surfactant-laden W + S and W + G, the equilibrium surface tension underestimates the rate by factors of about 2.4 and 1.9, and for W + S, the surface tension of the solvent brings it into the water range. The hole-coverage model then gives a nucleation rate about an order of magnitude lower for W + S than for W, so the longer W + S sheets are attributed to rarer nucleation, not slower expansion.
-
----
-
-### 17. [Surface-engineered paper-based fluorescence biointerface for monitoring bacterial extracellular proteolytic activity](https://doi.org/10.1016/j.mtcomm.2026.116930)
-
-**Authors:** Cláudia A. Silva, Eduarda Oliveira, Vanessa F. Cardoso, Filipe S. Silva, Tzanko Tzanov, Margarida M. Fernandes  
-**Venue/category:** Materials Today Communications  
-**Date:** 2027-01-01  
-**DOI:** `10.1016/j.mtcomm.2026.116930`  
+**DOI:** `10.1016/j.cej.2026.185080`  
 **Source(s):** Crossref  
 **Keyword score:** 7  
-**Matched:** biointerface  
+**Matched:** thermally activated delayed fluorescence  
+
+---
+
+### 9. [Design of a Conductive Hydrogel Coating to Improve Catheter–Tissue Coupling in Radiofrequency Ablation](https://doi.org/10.1039/d6tb01816e)
+
+**Authors:** Derek Bashe, Octavio Jalife, Archita Duvvada, Bhanaviya Venkat, Lukas Jaworski, Drew Bernard, Mathews John, Allison Post, Mehdi Razavi, Elizabeth Cosgriff-Hernandez  
+**Venue/category:** Journal of Materials Chemistry B  
+**Date:** 2027-01-01  
+**DOI:** `10.1039/d6tb01816e`  
+**Source(s):** Crossref  
+**Keyword score:** 7  
+**Matched:** conductive hydrogel  
+
+**Abstract**
+
+Radiofrequency ablation is a mainstay of cardiac rhythm management despite high recurrence rates. Current radiofrequency ablation catheters are limited by poor contact with trabeculated cardiac tissue that promotes uneven heating...
+
+---
+
+### 10. [Water-Driven Crystal Structural Evolution of Mn-Based MOCPs for Ratiometric Fluorescence Sensing of Tetracycline](https://doi.org/10.1021/acs.inorgchem.6c05098)
+
+**Authors:** Li Ma, Wan-Ting Bai, Dong-Rui Li, Jing-Yu Sun, Meng-Yu Chen, Shen-Na Chen, Zhan-Gang Han  
+**Venue/category:** Inorganic Chemistry  
+**Date:** 2026-12-23  
+**DOI:** `10.1021/acs.inorgchem.6c05098`  
+**Source(s):** Crossref  
+**Keyword score:** 6  
+**Matched:** fluorescent probe  
+
+**Abstract**
+
+Abstract Single-crystal-to-single-crystal (SC-SC) transformation is an effective strategy to modulate the structure and performance of metal-organic coordination polymers (MOCPs), yet the underlying structure−dimensionality correlation and transformation mechanism remain to be fully elucidated. Herein, a room-temperature, solvent-mediated structural reconstruction from a three-dimensional Mn-based MOCP (3D-Mn) to a one-dimensional (1D-Mn) one was achieved using 3,5-bis(3′,5′-dicarboxyphenyl)-1H-1,2,4-triazole and Mn(II), accompanied by a ligand conformational transition from twisted to planar. The entire transformation process was monitored by powder X-ray diffraction (PXRD) and optical microscopy, confirming a solvent-induced dissolution-recrystallization mechanism. The dynamic dissolution-recrystallization nature of this transformation was further corroborated by the controlled incorporation of exogenous metal ions with tunable concentrations during the transformation process. The optimized 1D-Mn with metal-modulated dual emission acts as a ratiometric fluorescent probe for tetracycline detection in aqueous media. This probe delivers a low detection limit of 1.8 × 10-7 M and satisfactory recoveries in milk samples.
 
 ---
