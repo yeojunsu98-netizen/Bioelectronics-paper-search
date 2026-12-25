@@ -1,26 +1,25 @@
 {
-  "run_day": "2026-12-24",
-  "report_path": "reports/2026-12-24.md",
-  "csv_path": "reports/2026-12-24.csv",
-  "new_candidate_count": 143,
-  "fetched_count": 483,
+  "run_day": "2026-12-25",
+  "report_path": "reports/2026-12-25.md",
+  "csv_path": "reports/2026-12-25.csv",
+  "new_candidate_count": 88,
+  "fetched_count": 599,
   "lookback_hours": 40,
   "source_query_counts": {
-    "Semantic Scholar": 9,
+    "Semantic Scholar": 6,
     "Crossref": 27,
-    "arXiv": 23
+    "arXiv": 27
   },
   "source_record_counts": {
-    "Semantic Scholar": 6,
-    "Crossref": 477,
+    "Semantic Scholar": 3,
+    "Crossref": 596,
     "arXiv": 0
   },
   "source_errors": {
-    "Semantic Scholar": "Semantic Scholar query 'mixed ionic electronic conductor' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=mixed+ionic+electronic+conductor&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc",
-    "arXiv": "arXiv query 'fluorescence lifetime imaging' failed: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22fluorescence+lifetime+imaging%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending"
+    "Semantic Scholar": "Semantic Scholar query 'wearable bioelectronics' failed: Request failed after retries: https://api.semanticscholar.org/graph/v1/paper/search/bulk: HTTP 429 rate limit from https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=wearable+bioelectronics&fields=title%2Cabstract%2Cyear%2Cvenue%2Cauthors%2Curl%2CpublicationDate%2CexternalIds&sort=publicationDate%3Adesc"
   },
   "health_degraded": true,
-  "kept_count": 16,
+  "kept_count": 8,
   "create_github_issue": true,
   "issue_body_path": "reports/issue_body.md"
 }
